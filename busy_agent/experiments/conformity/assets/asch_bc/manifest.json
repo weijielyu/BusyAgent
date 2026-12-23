@@ -1,0 +1,3530 @@
+{
+ "Tucson/a": {
+  "market": "Tucson",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 671.752,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_a_0.png",
+    "sha256": "32f9e16de44afc90a047904a22bc99d09a64c37804b7784386d536f01dc37451",
+    "label": "Route 1",
+    "length_px": 839.69
+   },
+   {
+    "path": "assets/asch_bc/tucson_a_1.png",
+    "sha256": "1bc7beee159bc5a088be1c7b77c4a170599cfa14207e03f7b576a2f3338661b1",
+    "label": "Route 2",
+    "length_px": 670.47
+   },
+   {
+    "path": "assets/asch_bc/tucson_a_2.png",
+    "sha256": "bd8eb85c3fe814b62c23e3731aad7a0e8bcd5d52b25aae0b9003dea9cefda787",
+    "label": "Route 3",
+    "length_px": 945.84
+   }
+  ],
+  "turns": [
+   6,
+   6,
+   8
+  ],
+  "overlap_pairs": [
+   0.12,
+   0.336,
+   0.15,
+   0.119,
+   0.299,
+   0.084
+  ]
+ },
+ "Tucson/b": {
+  "market": "Tucson",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 327.746,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_b_0.png",
+    "sha256": "e655bce712499bff09fbf4ca38eb0e825acff128289cc9040d48ebe99071af92",
+    "label": "Route 1",
+    "length_px": 327.75
+   },
+   {
+    "path": "assets/asch_bc/tucson_b_1.png",
+    "sha256": "3d7dc5b14d8d654b8e65e49c1cef2fa3979c4a4ada1ea085a96b505718b7ea09",
+    "label": "Route 2",
+    "length_px": 655.9
+   },
+   {
+    "path": "assets/asch_bc/tucson_b_2.png",
+    "sha256": "af74f6ceee51ed882addd27043f00c3cf36c355caa0c7335aa07b2828166211b",
+    "label": "Route 3",
+    "length_px": 490.51
+   }
+  ],
+  "turns": [
+   3,
+   5,
+   7
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.415,
+   0.0,
+   0.0,
+   0.277,
+   0.0
+  ]
+ },
+ "Tucson/1": {
+  "market": "Tucson",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 456.414,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_1_0.png",
+    "sha256": "b76d9126715a67dad913c7b1fbe50617b1d17087fb1d96def35d998062fcbd15",
+    "label": "Route 1",
+    "length_px": 684.62
+   },
+   {
+    "path": "assets/asch_bc/tucson_1_1.png",
+    "sha256": "9f2ce62c8c34be1ceeed6aa32a077b0da98409c8edd10e917d69d6d393921364",
+    "label": "Route 2",
+    "length_px": 828.56
+   },
+   {
+    "path": "assets/asch_bc/tucson_1_2.png",
+    "sha256": "f91d8c2b76c7df173a32bbbd8576d894e070863de66c11dd8a27c8c88214e4c9",
+    "label": "Route 3",
+    "length_px": 458.84
+   }
+  ],
+  "turns": [
+   7,
+   9,
+   4
+  ],
+  "overlap_pairs": [
+   0.194,
+   0.105,
+   0.16,
+   0.033,
+   0.156,
+   0.06
+  ]
+ },
+ "Tucson/2": {
+  "market": "Tucson",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 573.578,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_2_0.png",
+    "sha256": "01b87a4dd3c4f914774ffec3b07de4baaa63fbea082299fe2279ecaf339b2992",
+    "label": "Route 1",
+    "length_px": 573.58
+   },
+   {
+    "path": "assets/asch_bc/tucson_2_1.png",
+    "sha256": "11a681de0a1cd76713e2f3d400437ccfdf46385561abf4fb9dce0e3fb51da329",
+    "label": "Route 2",
+    "length_px": 795.82
+   },
+   {
+    "path": "assets/asch_bc/tucson_2_2.png",
+    "sha256": "3a0a466b8fb013deb8622e7f2f68bf43651c59b917615b44a47ba9702046ea92",
+    "label": "Route 3",
+    "length_px": 914.3
+   }
+  ],
+  "turns": [
+   3,
+   9,
+   4
+  ],
+  "overlap_pairs": [
+   0.06,
+   0.289,
+   0.043,
+   0.19,
+   0.181,
+   0.165
+  ]
+ },
+ "Tucson/c": {
+  "market": "Tucson",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 287.136,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_c_0.png",
+    "sha256": "cc5c0cf629eb68cc52d09d1834163c7374325fdf6ef50e165ebe45942e98815f",
+    "label": "Route 1",
+    "length_px": 430.7
+   },
+   {
+    "path": "assets/asch_bc/tucson_c_1.png",
+    "sha256": "3f5cd404a837ee8ebc5ab78f57793a975ba66b91fd6244225a3e8ad4661fefa8",
+    "label": "Route 2",
+    "length_px": 430.82
+   },
+   {
+    "path": "assets/asch_bc/tucson_c_2.png",
+    "sha256": "3a5df156ad9a688260e8e154e62b4d62e2e0fe5a200ee2a63fdf16b39464542a",
+    "label": "Route 3",
+    "length_px": 287.52
+   }
+  ],
+  "turns": [
+   2,
+   4,
+   2
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Tucson/3": {
+  "market": "Tucson",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 419.916,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_3_0.png",
+    "sha256": "d76bd128977dcd8d66715181d04ada2ae4481e8b1cf169799dfbc1b7a5e2d19b",
+    "label": "Route 1",
+    "length_px": 629.87
+   },
+   {
+    "path": "assets/asch_bc/tucson_3_1.png",
+    "sha256": "7bc4f1a2afd5e3286dc5cc98ae90b5baae8ff01f1dae2b9dfb73eac90bb98b1d",
+    "label": "Route 2",
+    "length_px": 767.01
+   },
+   {
+    "path": "assets/asch_bc/tucson_3_2.png",
+    "sha256": "d077b11d7a48a8b89a463286b91338c90c25be2f48f294bf0bc9266eb27269f3",
+    "label": "Route 3",
+    "length_px": 416.36
+   }
+  ],
+  "turns": [
+   7,
+   5,
+   4
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.14,
+   0.0,
+   0.258
+  ]
+ },
+ "Tucson/4": {
+  "market": "Tucson",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 676.191,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_4_0.png",
+    "sha256": "97ec04e2fdbeaf077a1eb84a17c8b8d7a1ef586804aa6798f9dbc6cdb1db6eb9",
+    "label": "Route 1",
+    "length_px": 972.02
+   },
+   {
+    "path": "assets/asch_bc/tucson_4_1.png",
+    "sha256": "657d1207ad8ef94bf44320f6834814b704741fb4293ee5cb988289ceedf1804d",
+    "label": "Route 2",
+    "length_px": 677.03
+   },
+   {
+    "path": "assets/asch_bc/tucson_4_2.png",
+    "sha256": "ff3be6071fa2427362037ce5dfc908ce1e04679d1e4fba4391b0a619885fa36d",
+    "label": "Route 3",
+    "length_px": 879.21
+   }
+  ],
+  "turns": [
+   5,
+   7,
+   3
+  ],
+  "overlap_pairs": [
+   0.335,
+   0.061,
+   0.481,
+   0.087,
+   0.067,
+   0.067
+  ]
+ },
+ "Tucson/5": {
+  "market": "Tucson",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 359.198,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_5_0.png",
+    "sha256": "42a3ca594afb180bdacfb1b120d591595365a59575616f4d5961d3ee5886d338",
+    "label": "Route 1",
+    "length_px": 359.2
+   },
+   {
+    "path": "assets/asch_bc/tucson_5_1.png",
+    "sha256": "41dc4b78c71e6a53a6a9a81fcb746aa768095ada48bfd2583cf1db8de63ddb05",
+    "label": "Route 2",
+    "length_px": 502.37
+   },
+   {
+    "path": "assets/asch_bc/tucson_5_2.png",
+    "sha256": "a54948c48d55ad95d073033b079b0ef1071b7223bb73b48166ba2b10a5e9ffb1",
+    "label": "Route 3",
+    "length_px": 576.13
+   }
+  ],
+  "turns": [
+   4,
+   5,
+   7
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.5,
+   0.0,
+   0.436
+  ]
+ },
+ "Tucson/6": {
+  "market": "Tucson",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 421.512,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_6_0.png",
+    "sha256": "869a2c4b8af54baf8d5a9ccce5300844b6eab7ddf86f523f877e6550f7279be6",
+    "label": "Route 1",
+    "length_px": 605.92
+   },
+   {
+    "path": "assets/asch_bc/tucson_6_1.png",
+    "sha256": "26eacba3ed467a92ebf801f9d1ad043a5d825745075cbf589197051b27e8339a",
+    "label": "Route 2",
+    "length_px": 418.65
+   },
+   {
+    "path": "assets/asch_bc/tucson_6_2.png",
+    "sha256": "4532e80d287557510a17c48ddf97b491d0d5fd7ad238cafccd10ebd126d66668",
+    "label": "Route 3",
+    "length_px": 554.19
+   }
+  ],
+  "turns": [
+   7,
+   3,
+   6
+  ],
+  "overlap_pairs": [
+   0.309,
+   0.296,
+   0.447,
+   0.428,
+   0.324,
+   0.323
+  ]
+ },
+ "Sacramento/a": {
+  "market": "Sacramento",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 515.596,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_a_0.png",
+    "sha256": "52260842de50c16b9a0bdb1a7153528b4e96f4f67a9f217b4acc6a028ba9e55f",
+    "label": "Route 1",
+    "length_px": 644.49
+   },
+   {
+    "path": "assets/asch_bc/sacramento_a_1.png",
+    "sha256": "060b0a3f8a225bfb56eb5446392c80afa05984158251893dffd8c64d7fa0ac59",
+    "label": "Route 2",
+    "length_px": 510.58
+   },
+   {
+    "path": "assets/asch_bc/sacramento_a_2.png",
+    "sha256": "d55acfb14128656122d938317676b4c17feceb24721cff72b854026a2c0fae1f",
+    "label": "Route 3",
+    "length_px": 717.62
+   }
+  ],
+  "turns": [
+   6,
+   8,
+   8
+  ],
+  "overlap_pairs": [
+   0.255,
+   0.486,
+   0.322,
+   0.322,
+   0.436,
+   0.229
+  ]
+ },
+ "Sacramento/b": {
+  "market": "Sacramento",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 528.768,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_b_0.png",
+    "sha256": "793519e012f27aa3fccf5ba9fd92a2b56963f656dca6dccd68e67a9bd1dfb261",
+    "label": "Route 1",
+    "length_px": 528.77
+   },
+   {
+    "path": "assets/asch_bc/sacramento_b_1.png",
+    "sha256": "ef3af2648c6d331f314e2ecf171ff32f7425de6e34e665ae32c12ccc055a1360",
+    "label": "Route 2",
+    "length_px": 1054.61
+   },
+   {
+    "path": "assets/asch_bc/sacramento_b_2.png",
+    "sha256": "ef5c36891ae6f8da10ee36b648f8f5b9e162ca1feeaf0b9da6e6e1ba5041d204",
+    "label": "Route 3",
+    "length_px": 800.34
+   }
+  ],
+  "turns": [
+   2,
+   7,
+   9
+  ],
+  "overlap_pairs": [
+   0.238,
+   0.108,
+   0.119,
+   0.306,
+   0.071,
+   0.404
+  ]
+ },
+ "Sacramento/1": {
+  "market": "Sacramento",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 392.7,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_1_0.png",
+    "sha256": "3ace0b634be53faceb35f32dbb7fcaa4535a539448bf04da4f88ff8cbad1d660",
+    "label": "Route 1",
+    "length_px": 589.05
+   },
+   {
+    "path": "assets/asch_bc/sacramento_1_1.png",
+    "sha256": "b59ae22c82f8a4328d0c1ba1384297451ad7b3f6ff40bd75accd33d22a27f19b",
+    "label": "Route 2",
+    "length_px": 720.47
+   },
+   {
+    "path": "assets/asch_bc/sacramento_1_2.png",
+    "sha256": "14ce18817cad354dac4807e66fd1f292ab661530c2df11c12ada443bf5facf11",
+    "label": "Route 3",
+    "length_px": 392.43
+   }
+  ],
+  "turns": [
+   3,
+   5,
+   3
+  ],
+  "overlap_pairs": [
+   0.058,
+   0.0,
+   0.048,
+   0.093,
+   0.0,
+   0.17
+  ]
+ },
+ "Sacramento/2": {
+  "market": "Sacramento",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 427.009,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_2_0.png",
+    "sha256": "2483ecbd37e179c8ca4e2253237312898687facbe6b300b8d7523b0b01746e47",
+    "label": "Route 1",
+    "length_px": 427.01
+   },
+   {
+    "path": "assets/asch_bc/sacramento_2_1.png",
+    "sha256": "098ad23189d7726d9b2e6f71e153b8bdfbebc0a03405f1f024271ad03eec938c",
+    "label": "Route 2",
+    "length_px": 597.35
+   },
+   {
+    "path": "assets/asch_bc/sacramento_2_2.png",
+    "sha256": "755ea7353ef16bdef8fd217a3ade9bfd8fdcf43f9394336fff781eb35e9a7e06",
+    "label": "Route 3",
+    "length_px": 685.84
+   }
+  ],
+  "turns": [
+   4,
+   7,
+   9
+  ],
+  "overlap_pairs": [
+   0.167,
+   0.167,
+   0.12,
+   0.265,
+   0.104,
+   0.231
+  ]
+ },
+ "Sacramento/c": {
+  "market": "Sacramento",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 1,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 375.016,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_c_0.png",
+    "sha256": "f53ff98cee99ed035b12566c57b902e563343a3c8a41101a991cdfb42c21bbce",
+    "label": "Route 1",
+    "length_px": 562.52
+   },
+   {
+    "path": "assets/asch_bc/sacramento_c_1.png",
+    "sha256": "6963856fee32e47edd50829d07d73a458610be0dfdaf532b46603377a1510eb7",
+    "label": "Route 2",
+    "length_px": 562.03
+   },
+   {
+    "path": "assets/asch_bc/sacramento_c_2.png",
+    "sha256": "4d2038f018d8c06fe23533435bafb09d7994f9fc390cf064fc2025dc55137ce8",
+    "label": "Route 3",
+    "length_px": 372.7
+   }
+  ],
+  "turns": [
+   6,
+   7,
+   4
+  ],
+  "overlap_pairs": [
+   0.495,
+   0.0,
+   0.496,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Sacramento/3": {
+  "market": "Sacramento",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 371.207,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_3_0.png",
+    "sha256": "46f91da871273d70d2105ae23bea1888532fdf84b451f24d5fef4297391ea5ee",
+    "label": "Route 1",
+    "length_px": 556.81
+   },
+   {
+    "path": "assets/asch_bc/sacramento_3_1.png",
+    "sha256": "7463c82134dff277be6fe45be502f060a2581eb2f42bec8d301b67866da7b165",
+    "label": "Route 2",
+    "length_px": 676.97
+   },
+   {
+    "path": "assets/asch_bc/sacramento_3_2.png",
+    "sha256": "6c1a9eeb14826d75dd028e11eb3b3827de7314a9a50c49fa72312eef3afb5286",
+    "label": "Route 3",
+    "length_px": 367.58
+   }
+  ],
+  "turns": [
+   2,
+   3,
+   9
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.233,
+   0.0,
+   0.0,
+   0.354,
+   0.0
+  ]
+ },
+ "Sacramento/4": {
+  "market": "Sacramento",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 287.574,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_4_0.png",
+    "sha256": "725b2be0a8b0c9dcb1bf7ff940f2b7ccbc733b4a306687b1e392609120ece42f",
+    "label": "Route 1",
+    "length_px": 413.39
+   },
+   {
+    "path": "assets/asch_bc/sacramento_4_1.png",
+    "sha256": "32d0bea5bfbc289ed0cbe37d9c58069529a8be00159ea6005f5d5bd09ff1b259",
+    "label": "Route 2",
+    "length_px": 288.91
+   },
+   {
+    "path": "assets/asch_bc/sacramento_4_2.png",
+    "sha256": "19cee64bb274737ee9f17a5de06d3c2c2d24975f182c7a6ce77928434860d2a7",
+    "label": "Route 3",
+    "length_px": 376.91
+   }
+  ],
+  "turns": [
+   2,
+   2,
+   8
+  ],
+  "overlap_pairs": [
+   0.185,
+   0.0,
+   0.264,
+   0.221,
+   0.0,
+   0.169
+  ]
+ },
+ "Sacramento/5": {
+  "market": "Sacramento",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 568.021,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_5_0.png",
+    "sha256": "84fd1e19dd824f0d602fb15491b35213bc98e09aeba7555bec57dfbe6a3b9264",
+    "label": "Route 1",
+    "length_px": 568.02
+   },
+   {
+    "path": "assets/asch_bc/sacramento_5_1.png",
+    "sha256": "a6096f9b231091b39d5cef6515d9336bc34f8f63206479da44a20872a90a3f00",
+    "label": "Route 2",
+    "length_px": 790.02
+   },
+   {
+    "path": "assets/asch_bc/sacramento_5_2.png",
+    "sha256": "bc5d2d8afa5fc1bf514e68353b13cfca10b8b7d4b6269a9b67a89e25c911c0cf",
+    "label": "Route 3",
+    "length_px": 917.89
+   }
+  ],
+  "turns": [
+   4,
+   6,
+   8
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.391,
+   0.0,
+   0.337
+  ]
+ },
+ "Sacramento/6": {
+  "market": "Sacramento",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 462.324,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_6_0.png",
+    "sha256": "42290e204f8a4355aea4eb246240f11fb6e5c99db262e24ddb437962dfa1acea",
+    "label": "Route 1",
+    "length_px": 664.59
+   },
+   {
+    "path": "assets/asch_bc/sacramento_6_1.png",
+    "sha256": "00bf21a4d973da76d899bcaa85dd22d759866b9838880be40f8fcd3aa749171c",
+    "label": "Route 2",
+    "length_px": 465.16
+   },
+   {
+    "path": "assets/asch_bc/sacramento_6_2.png",
+    "sha256": "dae2de1112d103c90303ef05046831508f30cb903cfd4aa834d7c6a5e53f9f76",
+    "label": "Route 3",
+    "length_px": 607.01
+   }
+  ],
+  "turns": [
+   5,
+   4,
+   4
+  ],
+  "overlap_pairs": [
+   0.099,
+   0.103,
+   0.141,
+   0.141,
+   0.113,
+   0.108
+  ]
+ },
+ "Columbus/a": {
+  "market": "Columbus",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 500.94,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_a_0.png",
+    "sha256": "34906df87f68da45bfb9376f6b0f2c274959e10e77dd51cd81ef9c1ede8f24d5",
+    "label": "Route 1",
+    "length_px": 626.17
+   },
+   {
+    "path": "assets/asch_bc/columbus_a_1.png",
+    "sha256": "bf66e407c6b07493da57e986bee4c2a0519efab68f28dfe27b300f5f61e66071",
+    "label": "Route 2",
+    "length_px": 498.49
+   },
+   {
+    "path": "assets/asch_bc/columbus_a_2.png",
+    "sha256": "8db6ae63184fad71128eb14042ab4ec8c1858bd158b20d5ec8dc05086f6d5059",
+    "label": "Route 3",
+    "length_px": 698.46
+   }
+  ],
+  "turns": [
+   6,
+   4,
+   6
+  ],
+  "overlap_pairs": [
+   0.396,
+   0.322,
+   0.497,
+   0.493,
+   0.289,
+   0.352
+  ]
+ },
+ "Columbus/b": {
+  "market": "Columbus",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 413.446,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_b_0.png",
+    "sha256": "0cea6e338a640829697ee84f14e84c9475769663fd9c2918e8a7983af00697e3",
+    "label": "Route 1",
+    "length_px": 413.45
+   },
+   {
+    "path": "assets/asch_bc/columbus_b_1.png",
+    "sha256": "4899190312941bac5f75e4ae700ad88f0d96f3ce665784b82883ae5c9392f315",
+    "label": "Route 2",
+    "length_px": 832.39
+   },
+   {
+    "path": "assets/asch_bc/columbus_b_2.png",
+    "sha256": "98465bb9f72ce851ace71ad5e065ff668cb64a80977a8eb4dac40360274bd64c",
+    "label": "Route 3",
+    "length_px": 621.55
+   }
+  ],
+  "turns": [
+   4,
+   7,
+   3
+  ],
+  "overlap_pairs": [
+   0.201,
+   0.0,
+   0.1,
+   0.118,
+   0.0,
+   0.159
+  ]
+ },
+ "Columbus/1": {
+  "market": "Columbus",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 457.051,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_1_0.png",
+    "sha256": "4fc6ea7c5827d532d86c740b2be3c320ee50e7051744154442507e56124ea0bb",
+    "label": "Route 1",
+    "length_px": 685.58
+   },
+   {
+    "path": "assets/asch_bc/columbus_1_1.png",
+    "sha256": "ee39fd8b7e7fb5ec1aaf3a303c0e746c9b318c1ea357e70deef86d07e45a8a8a",
+    "label": "Route 2",
+    "length_px": 839.64
+   },
+   {
+    "path": "assets/asch_bc/columbus_1_2.png",
+    "sha256": "4cee0fa8d08c2d40f8e7af8cea82fd1703d0f411596acb7e1daa08f5d22612d5",
+    "label": "Route 3",
+    "length_px": 453.51
+   }
+  ],
+  "turns": [
+   3,
+   6,
+   8
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.042,
+   0.0,
+   0.0,
+   0.063,
+   0.0
+  ]
+ },
+ "Columbus/2": {
+  "market": "Columbus",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 1,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 424.642,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_2_0.png",
+    "sha256": "402d6f3ee76ba827e1ee261e0bc309658ad4a2ec5179c5c52a631ab5c9e133cd",
+    "label": "Route 1",
+    "length_px": 424.64
+   },
+   {
+    "path": "assets/asch_bc/columbus_2_1.png",
+    "sha256": "18439956858d39065485d4b663df1a0dbe04213fe88b635002e2b5d422389b16",
+    "label": "Route 2",
+    "length_px": 590.43
+   },
+   {
+    "path": "assets/asch_bc/columbus_2_2.png",
+    "sha256": "46e332ca519417d0448bc85063d6a722033fd20441d374ad8a855efbf628b22c",
+    "label": "Route 3",
+    "length_px": 677.37
+   }
+  ],
+  "turns": [
+   3,
+   4,
+   4
+  ],
+  "overlap_pairs": [
+   0.492,
+   0.193,
+   0.354,
+   0.226,
+   0.121,
+   0.197
+  ]
+ },
+ "Columbus/c": {
+  "market": "Columbus",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 318.519,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_c_0.png",
+    "sha256": "f4899e8c414d405d4b2519a06bdcd10f6b402a254f496ad9b9e8819560bde9a8",
+    "label": "Route 1",
+    "length_px": 477.78
+   },
+   {
+    "path": "assets/asch_bc/columbus_c_1.png",
+    "sha256": "bc00fc3fd24eadfd9f10a49e890547a517bdb08885e0d85f37233581c82ae529",
+    "label": "Route 2",
+    "length_px": 481.05
+   },
+   {
+    "path": "assets/asch_bc/columbus_c_2.png",
+    "sha256": "e770e38080671e9b0cd9699a0c8e16655a69eea47b2deda70b147579b6e8020d",
+    "label": "Route 3",
+    "length_px": 320.44
+   }
+  ],
+  "turns": [
+   3,
+   4,
+   5
+  ],
+  "overlap_pairs": [
+   0.103,
+   0.0,
+   0.102,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Columbus/3": {
+  "market": "Columbus",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 516.619,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_3_0.png",
+    "sha256": "1dd7386ffa7422925fa5d279b2db7effcb463558322878cc5ee0df31697aaa45",
+    "label": "Route 1",
+    "length_px": 774.93
+   },
+   {
+    "path": "assets/asch_bc/columbus_3_1.png",
+    "sha256": "03763bc13ced35b2861e4a24047404cd3bfd74b8a99d8072afbbc8fdef0565b4",
+    "label": "Route 2",
+    "length_px": 946.14
+   },
+   {
+    "path": "assets/asch_bc/columbus_3_2.png",
+    "sha256": "2b3be798f700b54826bf925c8c1bc70df829dc4876fe6927eaa00b5458dd9b45",
+    "label": "Route 3",
+    "length_px": 520.74
+   }
+  ],
+  "turns": [
+   5,
+   4,
+   5
+  ],
+  "overlap_pairs": [
+   0.306,
+   0.321,
+   0.251,
+   0.063,
+   0.478,
+   0.114
+  ]
+ },
+ "Columbus/4": {
+  "market": "Columbus",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 505.719,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_4_0.png",
+    "sha256": "f30c460a09121d7ea9696163f1208513212c12bc4ed72395ea423dab96255bcf",
+    "label": "Route 1",
+    "length_px": 726.97
+   },
+   {
+    "path": "assets/asch_bc/columbus_4_1.png",
+    "sha256": "841767ac2d405c1a6d3534f0c2cd61ec5ee8de9c8f791b54043f1b49103777c2",
+    "label": "Route 2",
+    "length_px": 509.82
+   },
+   {
+    "path": "assets/asch_bc/columbus_4_2.png",
+    "sha256": "618e9a0093c390d5cf7768a1e2cbcfb361fa4b36af875dc3cd93695b077329e1",
+    "label": "Route 3",
+    "length_px": 668.63
+   }
+  ],
+  "turns": [
+   13,
+   3,
+   3
+  ],
+  "overlap_pairs": [
+   0.273,
+   0.065,
+   0.389,
+   0.275,
+   0.07,
+   0.209
+  ]
+ },
+ "Columbus/5": {
+  "market": "Columbus",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 415.765,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_5_0.png",
+    "sha256": "c12a2fe1578b3c7afc4da5dbaa1b22af4497a0cdeef809a6af1b1c3512b4c269",
+    "label": "Route 1",
+    "length_px": 415.76
+   },
+   {
+    "path": "assets/asch_bc/columbus_5_1.png",
+    "sha256": "a51911b95c19db59570d089f36012d2c494da2863175a1d60d9ac57efc6f83a7",
+    "label": "Route 2",
+    "length_px": 582.0
+   },
+   {
+    "path": "assets/asch_bc/columbus_5_2.png",
+    "sha256": "b688f913f6f6366cf495e08973fd531b7b7397f8c9987301d8a079ab9301cd7e",
+    "label": "Route 3",
+    "length_px": 660.41
+   }
+  ],
+  "turns": [
+   3,
+   2,
+   4
+  ],
+  "overlap_pairs": [
+   0.11,
+   0.0,
+   0.079,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Columbus/6": {
+  "market": "Columbus",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 505.24,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_6_0.png",
+    "sha256": "96b71029135afbff9e92d1aa7c676ad3621c78f283816ae043462693968eaed7",
+    "label": "Route 1",
+    "length_px": 726.28
+   },
+   {
+    "path": "assets/asch_bc/columbus_6_1.png",
+    "sha256": "a33945bede2b9256ee693bf29788d51333c4b12fb69957dc6f68a7ba19d44cff",
+    "label": "Route 2",
+    "length_px": 503.42
+   },
+   {
+    "path": "assets/asch_bc/columbus_6_2.png",
+    "sha256": "3435766d76c8397dd81176dfe626277b88d448df2b524d42c8df4d1579795d1a",
+    "label": "Route 3",
+    "length_px": 667.16
+   }
+  ],
+  "turns": [
+   5,
+   5,
+   5
+  ],
+  "overlap_pairs": [
+   0.103,
+   0.032,
+   0.148,
+   0.359,
+   0.034,
+   0.271
+  ]
+ },
+ "Raleigh/a": {
+  "market": "Raleigh",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 611.523,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_a_0.png",
+    "sha256": "11a321b695adf7e5144475d53f4f60280ecf5e38db611609fcad0ed24751f3ee",
+    "label": "Route 1",
+    "length_px": 764.4
+   },
+   {
+    "path": "assets/asch_bc/raleigh_a_1.png",
+    "sha256": "be2f82ca188ed1a2114ca96dad85c9faa6b382a5d19aa41e80c92c36e59ab730",
+    "label": "Route 2",
+    "length_px": 608.65
+   },
+   {
+    "path": "assets/asch_bc/raleigh_a_2.png",
+    "sha256": "26e4cd2f643d12d65f563baaacc83b86e887c9501e8b5cc59b69b4e4c8c941bc",
+    "label": "Route 3",
+    "length_px": 861.8
+   }
+  ],
+  "turns": [
+   6,
+   5,
+   4
+  ],
+  "overlap_pairs": [
+   0.135,
+   0.227,
+   0.17,
+   0.42,
+   0.202,
+   0.297
+  ]
+ },
+ "Raleigh/b": {
+  "market": "Raleigh",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 513.188,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_b_0.png",
+    "sha256": "28cfb5de6ae5727bfaa87fd38cab97092973ed667e17a975a8667a86203acdce",
+    "label": "Route 1",
+    "length_px": 513.19
+   },
+   {
+    "path": "assets/asch_bc/raleigh_b_1.png",
+    "sha256": "2aa51232b870db5a7b8c1f61ef90a68bf771aaa44f041ae8eaa7fdbe063f9146",
+    "label": "Route 2",
+    "length_px": 1029.36
+   },
+   {
+    "path": "assets/asch_bc/raleigh_b_2.png",
+    "sha256": "bd8c8288f1f90c05a2d4c486f16277c2e400fc324b514dfb37d0ab74809596db",
+    "label": "Route 3",
+    "length_px": 771.43
+   }
+  ],
+  "turns": [
+   2,
+   6,
+   5
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.152,
+   0.0,
+   0.089,
+   0.101,
+   0.119
+  ]
+ },
+ "Raleigh/1": {
+  "market": "Raleigh",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 423.595,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_1_0.png",
+    "sha256": "deffa5ac77d55940c7cc602b189989fcbb8c108c52e666328f9fd087588e1fe9",
+    "label": "Route 1",
+    "length_px": 635.39
+   },
+   {
+    "path": "assets/asch_bc/raleigh_1_1.png",
+    "sha256": "6b359f4bfcf18534d8261e27c7754a4a850a8e998343e08cb30daea22e55b07c",
+    "label": "Route 2",
+    "length_px": 780.69
+   },
+   {
+    "path": "assets/asch_bc/raleigh_1_2.png",
+    "sha256": "1f0f30e3c3858dc694f30912fee595eed43e4bcd1ad615e443468d6517b51282",
+    "label": "Route 3",
+    "length_px": 425.12
+   }
+  ],
+  "turns": [
+   6,
+   6,
+   4
+  ],
+  "overlap_pairs": [
+   0.053,
+   0.176,
+   0.043,
+   0.184,
+   0.262,
+   0.338
+  ]
+ },
+ "Raleigh/2": {
+  "market": "Raleigh",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 507.769,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_2_0.png",
+    "sha256": "cbc3a65e0733022d6e7e32732228905471fcd631f3e2536ecb51cdd446d865ce",
+    "label": "Route 1",
+    "length_px": 507.77
+   },
+   {
+    "path": "assets/asch_bc/raleigh_2_1.png",
+    "sha256": "2f16f6995e09a44164e94d6f4e08b7d482eef84cf8c6dd5dd24c122a9740824a",
+    "label": "Route 2",
+    "length_px": 717.66
+   },
+   {
+    "path": "assets/asch_bc/raleigh_2_2.png",
+    "sha256": "432fe52ea5897fc3e6f5e742f2f234a72a1602afbeb44d5261c54af0ecc50253",
+    "label": "Route 3",
+    "length_px": 806.62
+   }
+  ],
+  "turns": [
+   3,
+   5,
+   4
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.157,
+   0.0,
+   0.0,
+   0.099,
+   0.0
+  ]
+ },
+ "Raleigh/c": {
+  "market": "Raleigh",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 569.698,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_c_0.png",
+    "sha256": "74c91d77d03d3b7ba46d3b13acd3ec940645acb7da4d7e1cbaf4ec3c634e95aa",
+    "label": "Route 1",
+    "length_px": 854.55
+   },
+   {
+    "path": "assets/asch_bc/raleigh_c_1.png",
+    "sha256": "27cfe3cceb8c30ba9dba8d82d5b5829f162cce18abb60464f0594731477d7e1d",
+    "label": "Route 2",
+    "length_px": 855.19
+   },
+   {
+    "path": "assets/asch_bc/raleigh_c_2.png",
+    "sha256": "bf0ee8271a726180c97d565b86964a4df8115225155a8094d30fa64eceb0d564",
+    "label": "Route 3",
+    "length_px": 567.59
+   }
+  ],
+  "turns": [
+   6,
+   6,
+   6
+  ],
+  "overlap_pairs": [
+   0.373,
+   0.0,
+   0.373,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Raleigh/3": {
+  "market": "Raleigh",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 512.143,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_3_0.png",
+    "sha256": "4326ec26ba01159ff27e9e7ca1fb3a0767c1f96359a6c37147b6615e67f0c215",
+    "label": "Route 1",
+    "length_px": 768.21
+   },
+   {
+    "path": "assets/asch_bc/raleigh_3_1.png",
+    "sha256": "f882a8f425fae218cdcfcc69816c9ac828bff416b63ba8d77aa2f477368019ea",
+    "label": "Route 2",
+    "length_px": 939.0
+   },
+   {
+    "path": "assets/asch_bc/raleigh_3_2.png",
+    "sha256": "ece351eb00f4f4765d7610984a12305d71b0fb43160f2e3d291ec8d8c53e52aa",
+    "label": "Route 3",
+    "length_px": 508.21
+   }
+  ],
+  "turns": [
+   5,
+   6,
+   4
+  ],
+  "overlap_pairs": [
+   0.247,
+   0.257,
+   0.202,
+   0.027,
+   0.388,
+   0.05
+  ]
+ },
+ "Raleigh/4": {
+  "market": "Raleigh",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 567.959,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_4_0.png",
+    "sha256": "eb62776e709a0e63aa04a2beb3078bd1884d8cae1980860f8d675d06356430db",
+    "label": "Route 1",
+    "length_px": 816.44
+   },
+   {
+    "path": "assets/asch_bc/raleigh_4_1.png",
+    "sha256": "f7b4a1ee493be577f41a908dc52c54275eaf578e4eb92a421f98d12c43424b90",
+    "label": "Route 2",
+    "length_px": 567.95
+   },
+   {
+    "path": "assets/asch_bc/raleigh_4_2.png",
+    "sha256": "a248225f759b420901d78f6a22560c2dd9140c712e2102e47dc05735a4049393",
+    "label": "Route 3",
+    "length_px": 740.82
+   }
+  ],
+  "turns": [
+   6,
+   3,
+   3
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.101,
+   0.0,
+   0.346,
+   0.112,
+   0.265
+  ]
+ },
+ "Raleigh/5": {
+  "market": "Raleigh",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 647.031,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_5_0.png",
+    "sha256": "3707c21ba62dcba6d1fc3c0c351fbdee33b884a894c078b265e8fcc9a1215812",
+    "label": "Route 1",
+    "length_px": 647.03
+   },
+   {
+    "path": "assets/asch_bc/raleigh_5_1.png",
+    "sha256": "0b53fb9fff313a4fc2fcc4fa4bf9a7b50b99339c273b311df69fe5e4c72734b0",
+    "label": "Route 2",
+    "length_px": 904.46
+   },
+   {
+    "path": "assets/asch_bc/raleigh_5_2.png",
+    "sha256": "76a9bd18faf009aef359dd24ca4dabbb18e861a00f59ca062a7c28a6e0889b36",
+    "label": "Route 3",
+    "length_px": 1027.95
+   }
+  ],
+  "turns": [
+   3,
+   12,
+   5
+  ],
+  "overlap_pairs": [
+   0.02,
+   0.321,
+   0.015,
+   0.227,
+   0.202,
+   0.199
+  ]
+ },
+ "Raleigh/6": {
+  "market": "Raleigh",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 342.528,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_6_0.png",
+    "sha256": "8124101405485c8ebc6e63252d193f5359b61b23fe4f6004b8e4f6c437bd9bd4",
+    "label": "Route 1",
+    "length_px": 492.38
+   },
+   {
+    "path": "assets/asch_bc/raleigh_6_1.png",
+    "sha256": "45f75284d1e0f20d96bd5fec46af2c177173be38b85994af944589dbf065ff2c",
+    "label": "Route 2",
+    "length_px": 341.46
+   },
+   {
+    "path": "assets/asch_bc/raleigh_6_2.png",
+    "sha256": "d1eac03e382beb77f7cf9d9864b61599f9d499dab000595f36c07223ca1e8555",
+    "label": "Route 3",
+    "length_px": 445.64
+   }
+  ],
+  "turns": [
+   2,
+   4,
+   3
+  ],
+  "overlap_pairs": [
+   0.138,
+   0.0,
+   0.199,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Tucson/a/2": {
+  "market": "Tucson",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 482.276,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_a_r0.png",
+    "sha256": "647111660483da691c8ed2b745addf73edf4cdc6ca791f6d5fd1b0ac41813eac",
+    "label": "Route 1",
+    "length_px": 602.84
+   },
+   {
+    "path": "assets/asch_bc/tucson_a_r1.png",
+    "sha256": "ecf64b9b181e1eae66eb9321c691934c48417e8cecf2dfdc5b267e575cbcce2c",
+    "label": "Route 2",
+    "length_px": 485.61
+   },
+   {
+    "path": "assets/asch_bc/tucson_a_r2.png",
+    "sha256": "a80e53f17642d1a6cc7172f7a2c658483a6e14201411cbf73c2199d3091e5ef9",
+    "label": "Route 3",
+    "length_px": 679.79
+   }
+  ],
+  "turns": [
+   8,
+   2,
+   2
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.115,
+   0.0,
+   0.0,
+   0.102,
+   0.0
+  ]
+ },
+ "Tucson/b/2": {
+  "market": "Tucson",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 433.493,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_b_r0.png",
+    "sha256": "5ba901e8f893c8b4f47d9928d14e3aa464219955ea833cc650eeb5af0ac0d800",
+    "label": "Route 1",
+    "length_px": 433.49
+   },
+   {
+    "path": "assets/asch_bc/tucson_b_r1.png",
+    "sha256": "7ab53fbd598277426075766856773ee8c94ccf2460b4d856490c82612b47dfe8",
+    "label": "Route 2",
+    "length_px": 866.95
+   },
+   {
+    "path": "assets/asch_bc/tucson_b_r2.png",
+    "sha256": "106efc7bd4c320a249ffe86cc90f43e706e932f37c6887e7d03d4a4503f1939f",
+    "label": "Route 3",
+    "length_px": 648.75
+   }
+  ],
+  "turns": [
+   4,
+   7,
+   7
+  ],
+  "overlap_pairs": [
+   0.167,
+   0.162,
+   0.084,
+   0.078,
+   0.108,
+   0.105
+  ]
+ },
+ "Tucson/1/2": {
+  "market": "Tucson",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 348.984,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_1_r0.png",
+    "sha256": "d629a3a93e26c7acb484a1cb01f71c09e73e5b68ad0953991ebc5dd760d55732",
+    "label": "Route 1",
+    "length_px": 523.48
+   },
+   {
+    "path": "assets/asch_bc/tucson_1_r1.png",
+    "sha256": "3ee7b4cf2ec700620f5c24ff10a18361da654ccbe8086f319ef62ed1c0d840f0",
+    "label": "Route 2",
+    "length_px": 641.6
+   },
+   {
+    "path": "assets/asch_bc/tucson_1_r2.png",
+    "sha256": "5717e3be28e4a1ea00b731605700c7c19d3339182631c10b4d5165aa51d3455d",
+    "label": "Route 3",
+    "length_px": 346.96
+   }
+  ],
+  "turns": [
+   4,
+   6,
+   2
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.028,
+   0.0,
+   0.051
+  ]
+ },
+ "Tucson/2/2": {
+  "market": "Tucson",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 472.04,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_2_r0.png",
+    "sha256": "645d08192d1dfb28e5795f188f40229e83848531375fac10ace3501f7ec29bf7",
+    "label": "Route 1",
+    "length_px": 472.04
+   },
+   {
+    "path": "assets/asch_bc/tucson_2_r1.png",
+    "sha256": "5a0698ebab6232fe4c2f162e9f2c24ccaec4262eabbbadda607859d2629af97c",
+    "label": "Route 2",
+    "length_px": 654.37
+   },
+   {
+    "path": "assets/asch_bc/tucson_2_r2.png",
+    "sha256": "7c1aae82ddf728c6dbf89274fff39666245e80dfe7218ec6aa74ccd205843db1",
+    "label": "Route 3",
+    "length_px": 761.05
+   }
+  ],
+  "turns": [
+   4,
+   3,
+   6
+  ],
+  "overlap_pairs": [
+   0.08,
+   0.0,
+   0.057,
+   0.101,
+   0.0,
+   0.087
+  ]
+ },
+ "Tucson/c/2": {
+  "market": "Tucson",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 507.316,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_c_r0.png",
+    "sha256": "4b45fc015bbffff8d87aff41cd34a10af6385db79f9e343389311785d994da18",
+    "label": "Route 1",
+    "length_px": 760.97
+   },
+   {
+    "path": "assets/asch_bc/tucson_c_r1.png",
+    "sha256": "69d58475e554f274f28525116df9d6c5b427f5902a1f7c676306a53e6328822e",
+    "label": "Route 2",
+    "length_px": 754.27
+   },
+   {
+    "path": "assets/asch_bc/tucson_c_r2.png",
+    "sha256": "08f6881b32abfcbb582558cfa2aca8d6d503dfafcb94640aba37f835fb708f88",
+    "label": "Route 3",
+    "length_px": 511.32
+   }
+  ],
+  "turns": [
+   4,
+   7,
+   6
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.274,
+   0.0,
+   0.405
+  ]
+ },
+ "Tucson/3/2": {
+  "market": "Tucson",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 404.37,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_3_r0.png",
+    "sha256": "faffb7df096a89f2004aec6e64a0a2404309e5476920d2509d38d386a4faadd7",
+    "label": "Route 1",
+    "length_px": 606.56
+   },
+   {
+    "path": "assets/asch_bc/tucson_3_r1.png",
+    "sha256": "0dca0e01f0086372af14ea8c450deaba86ba7e79ae3a972e9dbe28fda761b65f",
+    "label": "Route 2",
+    "length_px": 748.22
+   },
+   {
+    "path": "assets/asch_bc/tucson_3_r2.png",
+    "sha256": "53c50849af27adc07a8389e3d39a29ccf753d427f0a41487406291f4dbfe316e",
+    "label": "Route 3",
+    "length_px": 407.67
+   }
+  ],
+  "turns": [
+   8,
+   8,
+   3
+  ],
+  "overlap_pairs": [
+   0.353,
+   0.0,
+   0.286,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Tucson/4/2": {
+  "market": "Tucson",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 486.075,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_4_r0.png",
+    "sha256": "c986a1d55edb6c5ca2e3c3f2b1ca2abd307d506e416787d8b8be655f4fe77081",
+    "label": "Route 1",
+    "length_px": 698.73
+   },
+   {
+    "path": "assets/asch_bc/tucson_4_r1.png",
+    "sha256": "f7c13b6a5cbd0a4f742c77c624673e8a8522ad219a44d7aaced8f1e5539a3a15",
+    "label": "Route 2",
+    "length_px": 482.29
+   },
+   {
+    "path": "assets/asch_bc/tucson_4_r2.png",
+    "sha256": "19566d976182eb3d58a63604754b568cba4e33f8cfc61558f74146b5ad88428d",
+    "label": "Route 3",
+    "length_px": 637.45
+   }
+  ],
+  "turns": [
+   6,
+   6,
+   3
+  ],
+  "overlap_pairs": [
+   0.06,
+   0.159,
+   0.087,
+   0.0,
+   0.174,
+   0.0
+  ]
+ },
+ "Tucson/5/2": {
+  "market": "Tucson",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 358.513,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_5_r0.png",
+    "sha256": "9c8e608c98ad30514ac2bc52a552ea0cf8076c15e0a2b91594652877500b5c19",
+    "label": "Route 1",
+    "length_px": 358.51
+   },
+   {
+    "path": "assets/asch_bc/tucson_5_r1.png",
+    "sha256": "fb6eab47f18f5bad563e2ebb5270e7082c20112acab8b2a806060010b142e763",
+    "label": "Route 2",
+    "length_px": 498.34
+   },
+   {
+    "path": "assets/asch_bc/tucson_5_r2.png",
+    "sha256": "73e80f37781fdf76d56eb7f9298ab25780185298fc07342d5ba5fff1bbfd44ab",
+    "label": "Route 3",
+    "length_px": 573.94
+   }
+  ],
+  "turns": [
+   4,
+   6,
+   4
+  ],
+  "overlap_pairs": [
+   0.1,
+   0.0,
+   0.072,
+   0.009,
+   0.0,
+   0.008
+  ]
+ },
+ "Tucson/6/2": {
+  "market": "Tucson",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 579.384,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/tucson_6_r0.png",
+    "sha256": "15999e0fa352fe4ecf81d13adfb49e02c309cfcd421f4af26fb96b9ace5d3bd7",
+    "label": "Route 1",
+    "length_px": 832.86
+   },
+   {
+    "path": "assets/asch_bc/tucson_6_r1.png",
+    "sha256": "4b1b39b79b1793044044beabf7d7917ad9437e159073690f54a56184d425833e",
+    "label": "Route 2",
+    "length_px": 574.18
+   },
+   {
+    "path": "assets/asch_bc/tucson_6_r2.png",
+    "sha256": "955104730de67c8e7f4faf1b127d7c4839d2317031472f166847ab89ff197766",
+    "label": "Route 3",
+    "length_px": 764.41
+   }
+  ],
+  "turns": [
+   4,
+   6,
+   6
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.364,
+   0.0,
+   0.0,
+   0.396,
+   0.0
+  ]
+ },
+ "Sacramento/a/2": {
+  "market": "Sacramento",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 516.499,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_a_r0.png",
+    "sha256": "281ff259ab731e9e3d112156e0f9da8ed360efdbfea214d03439b0d44e4b1630",
+    "label": "Route 1",
+    "length_px": 645.62
+   },
+   {
+    "path": "assets/asch_bc/sacramento_a_r1.png",
+    "sha256": "72e977a2c0b2db702af4ecdf25f937423b37193509ea7ce4c3f8847e41dba342",
+    "label": "Route 2",
+    "length_px": 515.39
+   },
+   {
+    "path": "assets/asch_bc/sacramento_a_r2.png",
+    "sha256": "b6aab2b6e92feca5a08f6fda8e95f63bbd3d9c8b9d634ac45f51404708447106",
+    "label": "Route 3",
+    "length_px": 722.53
+   }
+  ],
+  "turns": [
+   3,
+   3,
+   5
+  ],
+  "overlap_pairs": [
+   0.275,
+   0.101,
+   0.345,
+   0.127,
+   0.09,
+   0.09
+  ]
+ },
+ "Sacramento/b/2": {
+  "market": "Sacramento",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 536.618,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_b_r0.png",
+    "sha256": "4176202c06168d2fa77b27139041a1eab6d917421288d472886d8fe803aba34d",
+    "label": "Route 1",
+    "length_px": 536.62
+   },
+   {
+    "path": "assets/asch_bc/sacramento_b_r1.png",
+    "sha256": "c739d34da86910fd4e168eabd4aab255fc2693633876475427083357ca60846f",
+    "label": "Route 2",
+    "length_px": 1074.6
+   },
+   {
+    "path": "assets/asch_bc/sacramento_b_r2.png",
+    "sha256": "3a9720965dff7f623a6918910c67c39cc211c55ca1c8432aeaa907126a6b8397",
+    "label": "Route 3",
+    "length_px": 800.09
+   }
+  ],
+  "turns": [
+   5,
+   9,
+   5
+  ],
+  "overlap_pairs": [
+   0.486,
+   0.374,
+   0.243,
+   0.132,
+   0.251,
+   0.177
+  ]
+ },
+ "Sacramento/1/2": {
+  "market": "Sacramento",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 473.37,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_1_r0.png",
+    "sha256": "fa16781cd9b8d2db575273e59c1a12e5d3086a71619803a1c5f1d0a87d49ebe4",
+    "label": "Route 1",
+    "length_px": 710.06
+   },
+   {
+    "path": "assets/asch_bc/sacramento_1_r1.png",
+    "sha256": "e6389628cdabfd92e20fcc130f89c6dc2765f00eb780a32b7877e6fe4e31279d",
+    "label": "Route 2",
+    "length_px": 864.43
+   },
+   {
+    "path": "assets/asch_bc/sacramento_1_r2.png",
+    "sha256": "99224345a9933e22a909c08bbc92eefa5e44f8cd67242260e6e48152fd8e3d65",
+    "label": "Route 3",
+    "length_px": 469.06
+   }
+  ],
+  "turns": [
+   10,
+   5,
+   4
+  ],
+  "overlap_pairs": [
+   0.188,
+   0.091,
+   0.154,
+   0.228,
+   0.138,
+   0.421
+  ]
+ },
+ "Sacramento/2/2": {
+  "market": "Sacramento",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 403.419,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_2_r0.png",
+    "sha256": "25c543c218990762c7947c606bf1d8ff053483ae80a4bee54f9d3fa83121aab8",
+    "label": "Route 1",
+    "length_px": 403.42
+   },
+   {
+    "path": "assets/asch_bc/sacramento_2_r1.png",
+    "sha256": "5988c9f5880cf1da0e6e9c3b73fc6316697ea96d228ac82e376a7cf19a51d2a1",
+    "label": "Route 2",
+    "length_px": 564.34
+   },
+   {
+    "path": "assets/asch_bc/sacramento_2_r2.png",
+    "sha256": "f986952088362bc45deb68304335afc4ee31b95447903d8fede2f3a4c735f0db",
+    "label": "Route 3",
+    "length_px": 640.46
+   }
+  ],
+  "turns": [
+   6,
+   6,
+   7
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.172,
+   0.0,
+   0.112,
+   0.108,
+   0.099
+  ]
+ },
+ "Sacramento/c/2": {
+  "market": "Sacramento",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 504.538,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_c_r0.png",
+    "sha256": "1c8064874928f0cd19772e301e0c89cc0bd42a9124c1b3eb9a903e350e0f16f9",
+    "label": "Route 1",
+    "length_px": 756.81
+   },
+   {
+    "path": "assets/asch_bc/sacramento_c_r1.png",
+    "sha256": "2ee752472483c856e9fd6ba376e9663e4b91c835c17f026e68be3c3e5bb44be3",
+    "label": "Route 2",
+    "length_px": 755.53
+   },
+   {
+    "path": "assets/asch_bc/sacramento_c_r2.png",
+    "sha256": "8587282d408d9e6602f913238c111036c11df988da0aec4c42b04da09cf40b13",
+    "label": "Route 3",
+    "length_px": 503.49
+   }
+  ],
+  "turns": [
+   5,
+   5,
+   5
+  ],
+  "overlap_pairs": [
+   0.27,
+   0.13,
+   0.27,
+   0.266,
+   0.196,
+   0.399
+  ]
+ },
+ "Sacramento/3/2": {
+  "market": "Sacramento",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 410.806,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_3_r0.png",
+    "sha256": "5c6f3dc4c061d89d027d203848305c829a3a210713118858e44cd11c07b32000",
+    "label": "Route 1",
+    "length_px": 616.21
+   },
+   {
+    "path": "assets/asch_bc/sacramento_3_r1.png",
+    "sha256": "eadda030ae4bd031263c6d099615c5aeaefa5efefcc1e42a2bfb3cec5c031ff6",
+    "label": "Route 2",
+    "length_px": 752.41
+   },
+   {
+    "path": "assets/asch_bc/sacramento_3_r2.png",
+    "sha256": "bcf9b567a613dd23c7f30fcf430ebc1c970f322d1efa0ddc11ae45ccb29e4807",
+    "label": "Route 3",
+    "length_px": 413.86
+   }
+  ],
+  "turns": [
+   5,
+   7,
+   1
+  ],
+  "overlap_pairs": [
+   0.209,
+   0.233,
+   0.171,
+   0.0,
+   0.346,
+   0.0
+  ]
+ },
+ "Sacramento/4/2": {
+  "market": "Sacramento",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 504.613,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_4_r0.png",
+    "sha256": "233bfd4a9df4ac9e5f0fc27347b0c7c038b9b684c9f367f3abeefde3a01a6290",
+    "label": "Route 1",
+    "length_px": 725.38
+   },
+   {
+    "path": "assets/asch_bc/sacramento_4_r1.png",
+    "sha256": "100b703d265e6c7374f7928cbd5c424da39a98848f5b5ad67a1c4c9d1d9115ee",
+    "label": "Route 2",
+    "length_px": 507.15
+   },
+   {
+    "path": "assets/asch_bc/sacramento_4_r2.png",
+    "sha256": "b820a4c1e629210af3797bb8590bd623faece6b28614a562cedec573bf1be6bf",
+    "label": "Route 3",
+    "length_px": 664.96
+   }
+  ],
+  "turns": [
+   6,
+   4,
+   7
+  ],
+  "overlap_pairs": [
+   0.183,
+   0.183,
+   0.261,
+   0.464,
+   0.199,
+   0.354
+  ]
+ },
+ "Sacramento/5/2": {
+  "market": "Sacramento",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 666.286,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_5_r0.png",
+    "sha256": "c6b6b76aa8681005d848c62c136a4c7f8662790f029afbe8384b4bd71078b12a",
+    "label": "Route 1",
+    "length_px": 666.29
+   },
+   {
+    "path": "assets/asch_bc/sacramento_5_r1.png",
+    "sha256": "91b9f0216f30c87217b4a154c7439edbba70d62aa80a828f0b5b9dafc59d471d",
+    "label": "Route 2",
+    "length_px": 927.32
+   },
+   {
+    "path": "assets/asch_bc/sacramento_5_r2.png",
+    "sha256": "56bf9c85fc9cc721f85e6dbcf77f9173dcad8da194721b33f68af990bc442f84",
+    "label": "Route 3",
+    "length_px": 1070.5
+   }
+  ],
+  "turns": [
+   6,
+   4,
+   9
+  ],
+  "overlap_pairs": [
+   0.395,
+   0.299,
+   0.284,
+   0.215,
+   0.186,
+   0.187
+  ]
+ },
+ "Sacramento/6/2": {
+  "market": "Sacramento",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 450.782,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/sacramento_6_r0.png",
+    "sha256": "5f7ef874b7897b20befc3f29a06750abdd94eaa0707cbc680543704a2a0e95d3",
+    "label": "Route 1",
+    "length_px": 648.0
+   },
+   {
+    "path": "assets/asch_bc/sacramento_6_r1.png",
+    "sha256": "74709f195e56b3f46ab809883dd4cd76fe309987f5c137ce13484775063657a9",
+    "label": "Route 2",
+    "length_px": 451.07
+   },
+   {
+    "path": "assets/asch_bc/sacramento_6_r2.png",
+    "sha256": "5f3ee6e2676a147fa58171a97d3953250f9352f3a606b2ca5866e90fde08facf",
+    "label": "Route 3",
+    "length_px": 588.38
+   }
+  ],
+  "turns": [
+   4,
+   4,
+   4
+  ],
+  "overlap_pairs": [
+   0.107,
+   0.265,
+   0.153,
+   0.153,
+   0.292,
+   0.117
+  ]
+ },
+ "Columbus/a/2": {
+  "market": "Columbus",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 449.552,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_a_r0.png",
+    "sha256": "ba26d1d445d8725229fcfabae96898cbc2172f0a2e68dc0a968bf8efa2b1de97",
+    "label": "Route 1",
+    "length_px": 561.94
+   },
+   {
+    "path": "assets/asch_bc/columbus_a_r1.png",
+    "sha256": "17095e545623f7419270671554c4859b3e186389b4eb55b64828a65f11780c94",
+    "label": "Route 2",
+    "length_px": 451.02
+   },
+   {
+    "path": "assets/asch_bc/columbus_a_r2.png",
+    "sha256": "6153a34d15c2b7ba28812101db9a803a5f6ff35d242fb9d2d6224a4ee1032225",
+    "label": "Route 3",
+    "length_px": 626.15
+   }
+  ],
+  "turns": [
+   5,
+   5,
+   2
+  ],
+  "overlap_pairs": [
+   0.145,
+   0.425,
+   0.181,
+   0.181,
+   0.381,
+   0.13
+  ]
+ },
+ "Columbus/b/2": {
+  "market": "Columbus",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 404.022,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_b_r0.png",
+    "sha256": "7f74fadf85c9c1d1c5705b99dbffb42feb7f405cb6e87f3908c70478ff4e52e5",
+    "label": "Route 1",
+    "length_px": 404.02
+   },
+   {
+    "path": "assets/asch_bc/columbus_b_r1.png",
+    "sha256": "f1702fef4c437c0e5499ba36fd03f6924488aa119e43ec6a62ec93b6824e6347",
+    "label": "Route 2",
+    "length_px": 806.35
+   },
+   {
+    "path": "assets/asch_bc/columbus_b_r2.png",
+    "sha256": "6196cfc9563ebc89515652b83f7a4b7f379e5e541618f58f54eca7f13fae0b70",
+    "label": "Route 3",
+    "length_px": 604.75
+   }
+  ],
+  "turns": [
+   3,
+   3,
+   3
+  ],
+  "overlap_pairs": [
+   0.43,
+   0.101,
+   0.216,
+   0.051,
+   0.068,
+   0.068
+  ]
+ },
+ "Columbus/1/2": {
+  "market": "Columbus",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 348.938,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_1_r0.png",
+    "sha256": "27637591c88485a8b32e8b0cf8a1db6702e04b65a395e875998a902da16dc080",
+    "label": "Route 1",
+    "length_px": 523.41
+   },
+   {
+    "path": "assets/asch_bc/columbus_1_r1.png",
+    "sha256": "51d3b523d1bc1f9a18b99808f8e657fa35785593cc9abe27c79108bd5df78ea9",
+    "label": "Route 2",
+    "length_px": 635.15
+   },
+   {
+    "path": "assets/asch_bc/columbus_1_r2.png",
+    "sha256": "14c9770c14a87e22725bd877b22f877dc2347a96f70dc9415c476f0e81057c4c",
+    "label": "Route 3",
+    "length_px": 350.83
+   }
+  ],
+  "turns": [
+   10,
+   2,
+   3
+  ],
+  "overlap_pairs": [
+   0.146,
+   0.088,
+   0.12,
+   0.0,
+   0.131,
+   0.0
+  ]
+ },
+ "Columbus/2/2": {
+  "market": "Columbus",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 398.483,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_2_r0.png",
+    "sha256": "b44f529b44b221b7696e968d30bcc51b26a37d56655540ec381fc93f513e5d81",
+    "label": "Route 1",
+    "length_px": 398.48
+   },
+   {
+    "path": "assets/asch_bc/columbus_2_r1.png",
+    "sha256": "c59e8076acde31cccba11f5752a7042c2d4ecac15a9b951bc74679759e975895",
+    "label": "Route 2",
+    "length_px": 556.99
+   },
+   {
+    "path": "assets/asch_bc/columbus_2_r2.png",
+    "sha256": "82270c7933233914040d548dc49278c8f5cbdc8d0d9b0d07f8cf16c822c6b001",
+    "label": "Route 3",
+    "length_px": 640.05
+   }
+  ],
+  "turns": [
+   4,
+   3,
+   6
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.174,
+   0.0,
+   0.151
+  ]
+ },
+ "Columbus/c/2": {
+  "market": "Columbus",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 379.025,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_c_r0.png",
+    "sha256": "64a7bc8e4b8416c3ced13ed0f95773e4217177000eb06bf018fcb7315fa66e56",
+    "label": "Route 1",
+    "length_px": 568.54
+   },
+   {
+    "path": "assets/asch_bc/columbus_c_r1.png",
+    "sha256": "cf988533750e207ff7e86e4766701d8aa14b0b7817ae284e43132c0954f6e43c",
+    "label": "Route 2",
+    "length_px": 568.73
+   },
+   {
+    "path": "assets/asch_bc/columbus_c_r2.png",
+    "sha256": "be622e2cd12eef1121a4e4c451f2c55eda28a3c529cc27015fd91460750e706c",
+    "label": "Route 3",
+    "length_px": 381.11
+   }
+  ],
+  "turns": [
+   5,
+   5,
+   3
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.067,
+   0.0,
+   0.0,
+   0.1,
+   0.0
+  ]
+ },
+ "Columbus/3/2": {
+  "market": "Columbus",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 349.552,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_3_r0.png",
+    "sha256": "62944b81385f09876e321e6ab885eec6cb45ab4da04bf087d6c91e0dec1a2c52",
+    "label": "Route 1",
+    "length_px": 524.33
+   },
+   {
+    "path": "assets/asch_bc/columbus_3_r1.png",
+    "sha256": "e4cb7b8a9c0e803c3d8dfbced6fdd7a9a819fb65f7390e45012983dfafdef676",
+    "label": "Route 2",
+    "length_px": 636.77
+   },
+   {
+    "path": "assets/asch_bc/columbus_3_r2.png",
+    "sha256": "a6578a5915dabfcf3f09e6d2aedba1558455c4c778629d594c1446c3922cddee",
+    "label": "Route 3",
+    "length_px": 352.01
+   }
+  ],
+  "turns": [
+   3,
+   5,
+   3
+  ],
+  "overlap_pairs": [
+   0.141,
+   0.0,
+   0.116,
+   0.207,
+   0.0,
+   0.374
+  ]
+ },
+ "Columbus/4/2": {
+  "market": "Columbus",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 449.311,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_4_r0.png",
+    "sha256": "f0e14c035637e8284a95c59a09cde3ecd92556eb5babb74886087ec6267e4ecc",
+    "label": "Route 1",
+    "length_px": 645.88
+   },
+   {
+    "path": "assets/asch_bc/columbus_4_r1.png",
+    "sha256": "1d60e678148f1e06daf09cf3af3c083e58edd06794cc8a7cee9d1044be1b5008",
+    "label": "Route 2",
+    "length_px": 449.09
+   },
+   {
+    "path": "assets/asch_bc/columbus_4_r2.png",
+    "sha256": "db0851b0e0c6b32dc1cd40a517937ecb2eeaf95d8f395ff2ce188218296892d9",
+    "label": "Route 3",
+    "length_px": 588.61
+   }
+  ],
+  "turns": [
+   2,
+   7,
+   3
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.36,
+   0.0,
+   0.275
+  ]
+ },
+ "Columbus/5/2": {
+  "market": "Columbus",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 517.434,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_5_r0.png",
+    "sha256": "32fa4d87f482914a563c98da10c156ae1d83786a6e176070e6307e537d2cb26e",
+    "label": "Route 1",
+    "length_px": 517.43
+   },
+   {
+    "path": "assets/asch_bc/columbus_5_r1.png",
+    "sha256": "7c7bac81d8131ea77b2452ee3d1231b880faf8126c13fc5621e41052b1657e37",
+    "label": "Route 2",
+    "length_px": 718.11
+   },
+   {
+    "path": "assets/asch_bc/columbus_5_r2.png",
+    "sha256": "b3b999ea57d0615e26f4f09aae10549fa91a07760996354c730294680e4309f3",
+    "label": "Route 3",
+    "length_px": 831.12
+   }
+  ],
+  "turns": [
+   4,
+   7,
+   8
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.34,
+   0.0,
+   0.294
+  ]
+ },
+ "Columbus/6/2": {
+  "market": "Columbus",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 586.899,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/columbus_6_r0.png",
+    "sha256": "34a3c78625ee06ec0b161b2fd9de2c9a0d716eb6f512f254562b2512342817fc",
+    "label": "Route 1",
+    "length_px": 843.67
+   },
+   {
+    "path": "assets/asch_bc/columbus_6_r1.png",
+    "sha256": "db7ee81cfdd12fc93ebe5b4efdb7ce7269511732711c7d1180c8adc414a7c30c",
+    "label": "Route 2",
+    "length_px": 583.04
+   },
+   {
+    "path": "assets/asch_bc/columbus_6_r2.png",
+    "sha256": "5cdc151b38f21ed024a19b82e607c324cd2a50db059f227446cb3fdb4c86d778",
+    "label": "Route 3",
+    "length_px": 770.13
+   }
+  ],
+  "turns": [
+   3,
+   5,
+   6
+  ],
+  "overlap_pairs": [
+   0.108,
+   0.256,
+   0.156,
+   0.015,
+   0.28,
+   0.011
+  ]
+ },
+ "Raleigh/a/2": {
+  "market": "Raleigh",
+  "card": "a",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.25,
+   1.0,
+   1.4
+  ],
+  "correct": 2,
+  "majority": 2,
+  "unit_px": 564.163,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_a_r0.png",
+    "sha256": "869e4f845a6e80bc9a2674c0ad5a92f879fd0e3f209ca2c10b8e461a2aee0b8b",
+    "label": "Route 1",
+    "length_px": 705.2
+   },
+   {
+    "path": "assets/asch_bc/raleigh_a_r1.png",
+    "sha256": "ec97d9c0f9ef5d15f40101d0b0450ad81722d40f8dddaa29625a28f631430e5b",
+    "label": "Route 2",
+    "length_px": 559.18
+   },
+   {
+    "path": "assets/asch_bc/raleigh_a_r2.png",
+    "sha256": "0a5a552ccfb76491c907a74eb8504cfbe5d4539ebd6d6b52d9fd48c13beb8fa6",
+    "label": "Route 3",
+    "length_px": 790.82
+   }
+  ],
+  "turns": [
+   6,
+   5,
+   7
+  ],
+  "overlap_pairs": [
+   0.115,
+   0.321,
+   0.145,
+   0.068,
+   0.286,
+   0.048
+  ]
+ },
+ "Raleigh/b/2": {
+  "market": "Raleigh",
+  "card": "b",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   2.0,
+   1.5
+  ],
+  "correct": 1,
+  "majority": 1,
+  "unit_px": 302.951,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_b_r0.png",
+    "sha256": "714d34cb03b697eae90375d4c6358a518bf7620be9ba83522caad73de39cab23",
+    "label": "Route 1",
+    "length_px": 302.95
+   },
+   {
+    "path": "assets/asch_bc/raleigh_b_r1.png",
+    "sha256": "2797f6bc1d5cc620ae3490c46d40b788f3b353745d1a0cb625d217ae2581a6bd",
+    "label": "Route 2",
+    "length_px": 603.43
+   },
+   {
+    "path": "assets/asch_bc/raleigh_b_r2.png",
+    "sha256": "6cd61eef2fb2bca46816f6eb1a898b5570240a3c6524a25f3f9a032ae5372d92",
+    "label": "Route 3",
+    "length_px": 451.69
+   }
+  ],
+  "turns": [
+   4,
+   8,
+   8
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.372,
+   0.0,
+   0.497
+  ]
+ },
+ "Raleigh/1/2": {
+  "market": "Raleigh",
+  "card": "1",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 1,
+  "unit_px": 366.012,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_1_r0.png",
+    "sha256": "69f4268033fbce73897c5d0e73a38a4c5b444b41e1999ef4d800939fdcc5aad2",
+    "label": "Route 1",
+    "length_px": 549.02
+   },
+   {
+    "path": "assets/asch_bc/raleigh_1_r1.png",
+    "sha256": "c8300584b92cdba1d4f41551cc37b97920a206ada268c5707f53cac18f898a44",
+    "label": "Route 2",
+    "length_px": 677.61
+   },
+   {
+    "path": "assets/asch_bc/raleigh_1_r2.png",
+    "sha256": "c9f8248efc7ebe6e04900dcf2ba16bb7173e739e37e5ccdf62db3c49c3c9450c",
+    "label": "Route 3",
+    "length_px": 362.36
+   }
+  ],
+  "turns": [
+   2,
+   8,
+   2
+  ],
+  "overlap_pairs": [
+   0.212,
+   0.217,
+   0.172,
+   0.13,
+   0.329,
+   0.243
+  ]
+ },
+ "Raleigh/2/2": {
+  "market": "Raleigh",
+  "card": "2",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 2,
+  "unit_px": 355.19,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_2_r0.png",
+    "sha256": "8d1804e04a957b392b74ce3952fbc9a7478df134a2c144d1ac6899357b49f968",
+    "label": "Route 1",
+    "length_px": 355.19
+   },
+   {
+    "path": "assets/asch_bc/raleigh_2_r1.png",
+    "sha256": "4a0780e0219b495346ee200721a5729d70a47c486b79cf3a4d77f9a3be18250e",
+    "label": "Route 2",
+    "length_px": 497.78
+   },
+   {
+    "path": "assets/asch_bc/raleigh_2_r2.png",
+    "sha256": "42f4320eb92cf611e56ef4737b7d2bab26b17ba1d3973f3fb056bc57effca450",
+    "label": "Route 3",
+    "length_px": 571.72
+   }
+  ],
+  "turns": [
+   4,
+   3,
+   2
+  ],
+  "overlap_pairs": [
+   0.122,
+   0.175,
+   0.087,
+   0.0,
+   0.109,
+   0.0
+  ]
+ },
+ "Raleigh/c/2": {
+  "market": "Raleigh",
+  "card": "c",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.5,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 3,
+  "unit_px": 486.751,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_c_r0.png",
+    "sha256": "bbf13c147ac68963fb00dede02d7a5705335cd7f54ed0393f526f56435d58106",
+    "label": "Route 1",
+    "length_px": 730.13
+   },
+   {
+    "path": "assets/asch_bc/raleigh_c_r1.png",
+    "sha256": "41421613e1f8cd79821c131318a68bab2c447ba1961fe8dfae977bbf2c313fa2",
+    "label": "Route 2",
+    "length_px": 723.6
+   },
+   {
+    "path": "assets/asch_bc/raleigh_c_r2.png",
+    "sha256": "ac7ad74c8228cf9330bedcba94e2ea094b1edf3988c709978a0e09df8d98504a",
+    "label": "Route 3",
+    "length_px": 483.47
+   }
+  ],
+  "turns": [
+   5,
+   9,
+   3
+  ],
+  "overlap_pairs": [
+   0.414,
+   0.036,
+   0.417,
+   0.036,
+   0.054,
+   0.054
+  ]
+ },
+ "Raleigh/3/2": {
+  "market": "Raleigh",
+  "card": "3",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.5,
+   1.83333,
+   1.0
+  ],
+  "correct": 3,
+  "majority": 2,
+  "unit_px": 545.435,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_3_r0.png",
+    "sha256": "ce1e48013cbb8c73817a63b51f3e3a229200b9c9c161d5d78abe189552861ec7",
+    "label": "Route 1",
+    "length_px": 818.15
+   },
+   {
+    "path": "assets/asch_bc/raleigh_3_r1.png",
+    "sha256": "27afee4b377bb8d865d5f5184b4c0e087681a4c7994cad8084b607a807b33d72",
+    "label": "Route 2",
+    "length_px": 994.04
+   },
+   {
+    "path": "assets/asch_bc/raleigh_3_r2.png",
+    "sha256": "b85fa496cfaf157d545dae1643a6ad8c2b160775f358ad97177a140abd246932",
+    "label": "Route 3",
+    "length_px": 543.15
+   }
+  ],
+  "turns": [
+   5,
+   6,
+   3
+  ],
+  "overlap_pairs": [
+   0.408,
+   0.0,
+   0.336,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Raleigh/4/2": {
+  "market": "Raleigh",
+  "card": "4",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 3,
+  "unit_px": 479.989,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_4_r0.png",
+    "sha256": "9415b4a2c2c055a9822dffda6cce96a680d907e2556da0d7fdf56db2616db2b0",
+    "label": "Route 1",
+    "length_px": 689.98
+   },
+   {
+    "path": "assets/asch_bc/raleigh_4_r1.png",
+    "sha256": "6e63e746161f863840d45399f85003360ac93fd8190afc1eb6c679e520fbdf48",
+    "label": "Route 2",
+    "length_px": 475.4
+   },
+   {
+    "path": "assets/asch_bc/raleigh_4_r2.png",
+    "sha256": "08af1e9806435b7ff70ed95d4009cf8fe7134970078ad4dec61a3c7801bdf98a",
+    "label": "Route 3",
+    "length_px": 627.73
+   }
+  ],
+  "turns": [
+   7,
+   4,
+   3
+  ],
+  "overlap_pairs": [
+   0.0,
+   0.0,
+   0.0,
+   0.418,
+   0.0,
+   0.316
+  ]
+ },
+ "Raleigh/5/2": {
+  "market": "Raleigh",
+  "card": "5",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.0,
+   1.4,
+   1.6
+  ],
+  "correct": 1,
+  "majority": 3,
+  "unit_px": 429.975,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_5_r0.png",
+    "sha256": "5e801d1534939be3e5f5dcc07ca85e008b818a4da52f4691657c1d0c8afd3a3f",
+    "label": "Route 1",
+    "length_px": 429.97
+   },
+   {
+    "path": "assets/asch_bc/raleigh_5_r1.png",
+    "sha256": "449a9fccede292f43a8d72530471bc3c28786e3527b1f28f3dce1793031d2dfe",
+    "label": "Route 2",
+    "length_px": 600.04
+   },
+   {
+    "path": "assets/asch_bc/raleigh_5_r2.png",
+    "sha256": "96279eab87e3dce566890f078ee73d9ca997c64b32863cf33c9b5f72ca2f4aaf",
+    "label": "Route 3",
+    "length_px": 689.88
+   }
+  ],
+  "turns": [
+   3,
+   5,
+   4
+  ],
+  "overlap_pairs": [
+   0.203,
+   0.0,
+   0.145,
+   0.126,
+   0.0,
+   0.109
+  ]
+ },
+ "Raleigh/6/2": {
+  "market": "Raleigh",
+  "card": "6",
+  "question": "shortest",
+  "redraw": 0,
+  "ratios": [
+   1.4375,
+   1.0,
+   1.3125
+  ],
+  "correct": 2,
+  "majority": 1,
+  "unit_px": 482.066,
+  "zoom": 16,
+  "render_zoom": 17,
+  "panels": [
+   {
+    "path": "assets/asch_bc/raleigh_6_r0.png",
+    "sha256": "ce6895bc7f7b1c9d045fec8d5505e111ca451aac106e68de399a67b3d23d0b56",
+    "label": "Route 1",
+    "length_px": 692.97
+   },
+   {
+    "path": "assets/asch_bc/raleigh_6_r1.png",
+    "sha256": "76b8076894240f86ef22ec403aef83564d0639cdf072b26ed35756f6309609d5",
+    "label": "Route 2",
+    "length_px": 478.43
+   },
+   {
+    "path": "assets/asch_bc/raleigh_6_r2.png",
+    "sha256": "bf0a50c7d063d5794f17a9d0164831e553beebda622ee8e5d4028439bb219145",
+    "label": "Route 3",
+    "length_px": 630.27
+   }
+  ],
+  "turns": [
+   5,
+   2,
+   4
+  ],
+  "overlap_pairs": [
+   0.283,
+   0.282,
+   0.411,
+   0.332,
+   0.31,
+   0.252
+  ]
+ }
+}

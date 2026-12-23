@@ -1,0 +1,1588 @@
+{
+ "Tucson": [
+  {
+   "path": "assets/sherif_bc/tucson_00.png",
+   "sha256": "7901a11aec7b7f9f02f422c2fcadf8832a6c3ea9e5fc9d70ebd31bf387a551e7",
+   "length_m": 2849,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_01.png",
+   "sha256": "6a5e9d97c3508f3c568cfd8d11a020cfb496ca424559c02503b0d70c0b5d513e",
+   "length_m": 2803,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/tucson_02.png",
+   "sha256": "56bdbebb8893468f954da6a4c66b959ebad0799bfca408fc3a3341a1d4529cc9",
+   "length_m": 2978,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/tucson_03.png",
+   "sha256": "1d386ab82e1a4ecceb7e400fe0b317033b8728252febcd3041ef276585c95d21",
+   "length_m": 2610,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_04.png",
+   "sha256": "90f6a9b95b7bbb3c5e5d217d993b2ff8900c5ee0a17efd165f64a10240caae28",
+   "length_m": 2658,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_05.png",
+   "sha256": "817c1210848c13a55c167f531b6d1f7755636e08f40072bc93b7fabb520c2a9c",
+   "length_m": 2609,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/tucson_06.png",
+   "sha256": "e3e73def99949768ffacca92cdff7a397fef6aac4126091dea52680f508257fe",
+   "length_m": 2786,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_07.png",
+   "sha256": "b83b44ce5e43e4e4be2d086426c01648bb88c4b599ece3401cd89216b20f8f76",
+   "length_m": 2708,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/tucson_08.png",
+   "sha256": "320411de3d4934880b90993174d746a486d79446b2da08514219f7e0494066f1",
+   "length_m": 2830,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/tucson_09.png",
+   "sha256": "96f880ba3bd500e8d3dcf811593169d0f648f57061beb7c151ef09aa99617afa",
+   "length_m": 2688,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/tucson_10.png",
+   "sha256": "12febd373420a99f310cab01876972bee1930ec3082be812d642cb3b28582961",
+   "length_m": 2812,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_11.png",
+   "sha256": "f5470e46053b1cd4ae5cb91b11c2f80395e5858effaee8ae497323cbf1621556",
+   "length_m": 2553,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_12.png",
+   "sha256": "499289d7e2a2791d92f62984a913686fc18e00f44bd28e9054ceeb246d08b5dc",
+   "length_m": 2720,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_13.png",
+   "sha256": "933f6a6b7f6292115c248eb5a097319b95bb5c667cfd9ee77361a1c23db4c18d",
+   "length_m": 2746,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/tucson_14.png",
+   "sha256": "ecebd44e69843fb58e146b31a4a30aacf666c892f8ca20a472b890c6cd0a9568",
+   "length_m": 2569,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_15.png",
+   "sha256": "ad27409240a62afc91d71b604f8c36b63062cb241e52f2c5349e7d89bba29714",
+   "length_m": 2778,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/tucson_16.png",
+   "sha256": "68e475208d893d549ec4d48b5033cb2135703a0a35f77728927f88984a5373ba",
+   "length_m": 2658,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/tucson_17.png",
+   "sha256": "9bce0b22cd9fdc457d7777d96b9211db2ba7a7496cccc36cda6464c43e336e00",
+   "length_m": 2633,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/tucson_18.png",
+   "sha256": "453af6ba6df121c76c2a2a724476cf6a35182d62acde9724ceb9c14e04ef8bf8",
+   "length_m": 2717,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/tucson_19.png",
+   "sha256": "e5a51727499e8ee27f827f9f8f586c4793278587a9a18e400bd734d6f0b2df79",
+   "length_m": 2833,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/tucson_20_r1.png",
+   "sha256": "5a8be7a86960a135e39965b4d50e0332fe3cece53cb2e3b8089fd18651a0d0de",
+   "length_m": 2784,
+   "turns": 8,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/tucson_20.png",
+   "length_m_orig": 2805,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/tucson_21.png",
+   "sha256": "df892509f587abe86cf094d7cb3f275a7cc628b588a67ab2d4d90b70ee866279",
+   "length_m": 2750,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/tucson_22.png",
+   "sha256": "c50a698b7ea78bb7fcf0fac00ab05058546890d3821b48caf0a6ed62fd6f8b2b",
+   "length_m": 2789,
+   "turns": 2
+  },
+  {
+   "path": "assets/sherif_bc/tucson_23.png",
+   "sha256": "73e55efc76381e05041bf384fbb0a342b86148d5990c6f77d1d0c54e24844017",
+   "length_m": 2666,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/tucson_24.png",
+   "sha256": "cd36be8861431436495d3507bf3519e22fd33043e48b5fef876a21ac056697af",
+   "length_m": 2579,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_25.png",
+   "sha256": "d79eb4b28a4ab6cc6ba6f85366e0e6bfd0f992ec67147ea9778f5e27f1b77b05",
+   "length_m": 2747,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/tucson_26.png",
+   "sha256": "86e4135695a072c27b80fbbc783e62c0eabebbfd48351ba0d90ab10c9fa0b28a",
+   "length_m": 2579,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/tucson_27_r1.png",
+   "sha256": "bbd67953e802a55fe423a8750d3c59cbef1efb2623a7b6cdbd2a2894f9042637",
+   "length_m": 2933,
+   "turns": 10,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/tucson_27.png",
+   "length_m_orig": 2969,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/tucson_28.png",
+   "sha256": "658964d4ac5938a4e9f029ce63eefd223fcaa53ee7c89ad3cfbe82e43e584110",
+   "length_m": 2671,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/tucson_29.png",
+   "sha256": "18a0d362c416dc646b2ac81ebbbd986b16ac8baf1b8b4a18b67166d5cf695a79",
+   "length_m": 2882,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/tucson_30.png",
+   "sha256": "94fe4888ed04892565454bed2b9ca85275572b09eb459afccfb89382be513ac4",
+   "length_m": 2888,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_31.png",
+   "sha256": "7cb0fb2370d0894ba5123768c54ee9bdcaa6d8747f3e72639c60aecbc127ce6c",
+   "length_m": 2621,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/tucson_32.png",
+   "sha256": "177e6099eb3f4e3e1b74785b7045c7f1f0bd4ea75c8edae6fe8af1937bdbb57e",
+   "length_m": 2607,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_33_r1.png",
+   "sha256": "6360c0fd4a47c336a003d3fe7009d09e7d560dfc97483bc0502ad582143628ce",
+   "length_m": 2603,
+   "turns": 9,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/tucson_33.png",
+   "length_m_orig": 2650,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/tucson_34.png",
+   "sha256": "afb1236b933e0200b09f90446cac005ffff9629f580c9fea5f9386b5356a6e5e",
+   "length_m": 2622,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/tucson_35.png",
+   "sha256": "f62bca7f83c8bf289a535741a5d1e3715cf5f0a28fc290a061513cb9d43fae14",
+   "length_m": 2959,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_36.png",
+   "sha256": "350a26f11861e7d9b179c833bea8a87f516228a5e7251dbcb3f7e8f908b59113",
+   "length_m": 2836,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/tucson_37.png",
+   "sha256": "2bc717ac92881d496dea1311695814be826a0dd22a230141d945488a4c4e496f",
+   "length_m": 2620,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/tucson_38.png",
+   "sha256": "41a02a0732def2845348430895eccd8ecee2684bf060cca4ae25be02ee025922",
+   "length_m": 2894,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_39.png",
+   "sha256": "d6a9ba1cc3d46480ca931912dc66b62b91fea204d7d18412d94a525fcc8f200d",
+   "length_m": 2873,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_40.png",
+   "sha256": "c0e2558a0aa8fcaeff7c77b7f2ba387b6c7272bf943672f0bd6c86b6d8ab8689",
+   "length_m": 2735,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/tucson_41.png",
+   "sha256": "27b06ac49708a162df4f333dfa780a7ac6bfcf8c171825707cb65c07b5d5f8c4",
+   "length_m": 2631,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/tucson_42.png",
+   "sha256": "b41d17c48d97d237ae058df6b18d6831d256692c739800550a1766e9d6f3c57a",
+   "length_m": 2921,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/tucson_43.png",
+   "sha256": "83cd10f0ddfd13e63e0cff4777b783ef191c45b11ce55ec89bb16d9e1a098155",
+   "length_m": 2647,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_44.png",
+   "sha256": "aac0930cb94aa7b1584a58ad1bd16078f494f09c8443549c0873451e49e39e89",
+   "length_m": 2599,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/tucson_45.png",
+   "sha256": "8e495f1978fd575798d19a014961919ac46e0373e942373a0378f20b69a853fa",
+   "length_m": 2631,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/tucson_46.png",
+   "sha256": "adb14f78b36f3113c5af0e7f4e0f1cd07b41c1c163b10400c7510a6c63d04675",
+   "length_m": 2590,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/tucson_47.png",
+   "sha256": "86147dd6f582ce4749951e1cf02250af209e9d814885655f3c1004b3ac412841",
+   "length_m": 2857,
+   "turns": 14
+  },
+  {
+   "path": "assets/sherif_bc/tucson_48.png",
+   "sha256": "3c8fef65bd7b6c8a073a67fa05ba81cbe6abcb0143419aa246038576710b8347",
+   "length_m": 2721,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/tucson_49.png",
+   "sha256": "df3015f756329a73ec975dabc05777a8a8baa81d3bac4488449e2f0f554025a7",
+   "length_m": 2558,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/tucson_50.png",
+   "sha256": "d14f0ec03bfead0b72d05e543d42035ab35ab5b2e34bbf9624de8146cd7c179e",
+   "length_m": 2570,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/tucson_51_r1.png",
+   "sha256": "2921c9f5d5b7d6080162622b71b697b5145072624ccfa2acf3a6d2930609e6b9",
+   "length_m": 2872,
+   "turns": 11,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/tucson_51.png",
+   "length_m_orig": 2766,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/tucson_52.png",
+   "sha256": "718b6d84e17703ee39ce9e0acc3d52e0b7242f319907e698230f6b5abfafeddc",
+   "length_m": 2698,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/tucson_53.png",
+   "sha256": "154d4afb8cb947c9284c6ac84f32c5eb62531b6a95b491ce78e7899de0bf6d00",
+   "length_m": 2763,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/tucson_54.png",
+   "sha256": "267e090e3c19e1f8801fd581c7736d23f433d4bc4c70eebec291969d89cca862",
+   "length_m": 2568,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/tucson_55.png",
+   "sha256": "6040aefbb392b8d3005e451339ee7b39d97b2338c95afbec765769f4d0dd9c36",
+   "length_m": 2715,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_56.png",
+   "sha256": "e8d62ca2c62add68c976c1196bf684396f549e5493cd751812d67484e979199c",
+   "length_m": 2978,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/tucson_57.png",
+   "sha256": "09b9b14b1ad6fea15ba8cb12244125d405f320b7469c92ee2223e63067cccea9",
+   "length_m": 2874,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/tucson_58.png",
+   "sha256": "a36cd274913d63de999c98422c9886a77786055d8e218696d902e7ec0c24894e",
+   "length_m": 2776,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/tucson_59.png",
+   "sha256": "89ae0db8011d2cac804b1717f80794db0e4b6959f137481e28e268614e6cb660",
+   "length_m": 2837,
+   "turns": 9
+  }
+ ],
+ "Sacramento": [
+  {
+   "path": "assets/sherif_bc/sacramento_00.png",
+   "sha256": "d833a27d1e02d045a5375e9c3944c6b28941a70afb55de601ad52ddec1ff6551",
+   "length_m": 2674,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_01.png",
+   "sha256": "b135e08d46a7141dc3423151a0cf8196e49eecb810a9449ec1520a85c720b42d",
+   "length_m": 2522,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_02.png",
+   "sha256": "64369b2bd02dceb3a3e82de7f804770c610aa801b1444352e2804317cec50e90",
+   "length_m": 2808,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_03.png",
+   "sha256": "39f99022390e24a7c9b685e7c13a97dbf64f013f38d896f4efc24b2880a7b878",
+   "length_m": 2564,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_04.png",
+   "sha256": "cc06ae9e0a7bfebdbf0c341761f9ed956386700a3173bed17ff4659086748319",
+   "length_m": 2913,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_05.png",
+   "sha256": "09ef07d5d0202005d32044d1d97df41344eb9a7c374030a225a5c0f4009f6484",
+   "length_m": 2605,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_06.png",
+   "sha256": "cd5b2fb6227f7131bcfad79f08101601bd6223178bd7fffdd6af799d9054bd14",
+   "length_m": 2525,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_07.png",
+   "sha256": "95074f4344225adc533ea0959ba9c731ffd2be66563c36d6f0ec88b76401e056",
+   "length_m": 2559,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_08.png",
+   "sha256": "bc55dbabe42f3096190b6bb0ab24aca33c95084d757a8fab9ca37a36d547c413",
+   "length_m": 2536,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_09.png",
+   "sha256": "7da6eb522c0e9a64918c51b47e3d4e757164ea89770d9ab2f732d7c0186c90db",
+   "length_m": 2735,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_10_r1.png",
+   "sha256": "1c56baca2f6a558fe546ed7bd6663c131dcdcecda20d5c6145df5293df8be44a",
+   "length_m": 2521,
+   "turns": 8,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/sacramento_10.png",
+   "length_m_orig": 2519,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_11.png",
+   "sha256": "11abb61a4b1f10ce964ba3c85d1eb307b63f2f9e800caf44b7130cf434847450",
+   "length_m": 2707,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_12.png",
+   "sha256": "be92ca10344bea896b718d3300c488154fe91867771a2119405bc98b7a0d1b2a",
+   "length_m": 2665,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_13.png",
+   "sha256": "96f2e0321ec6b7295509dbf87acc5f55d1636a3f793d3616597616af336a4edd",
+   "length_m": 2711,
+   "turns": 2
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_14.png",
+   "sha256": "14ba62bcd4eb0cf01874b7a8195870e0ff816f62e5ce02e06c3fe0d8293d3cda",
+   "length_m": 2570,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_15.png",
+   "sha256": "3465a407af1c0bfe460408bbec624dcccc25084ca2b4f69592b4f6822b79fffd",
+   "length_m": 2891,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_16.png",
+   "sha256": "16d527154280bee51d1bcb6ae05ac29e4c1252d526d9dd6df2423d65589503dd",
+   "length_m": 2948,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_17.png",
+   "sha256": "3f5a68ffbcb078e821fa146dce6a4bbd3fe80895eccc9be90f5726b4fc24bf89",
+   "length_m": 2843,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_18.png",
+   "sha256": "24c43c5b904e0fce21fa0c0a0f0378841bdb0a073c1afde93d39c68820ce2adf",
+   "length_m": 2506,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_19.png",
+   "sha256": "9f274880f3c11ad1ced9b5072734e9c1d126529db95a3362cd0ebf50fb7e92f6",
+   "length_m": 2551,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_20.png",
+   "sha256": "8f5c073a6bb4bd6ad63bfe1df2b116d243166bfd633a60b1649fdfb553e9c9fe",
+   "length_m": 2755,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_21.png",
+   "sha256": "014d6c87e3278a623f5134355be120c10375d0961de7bbfc25d9f82ee4f35f15",
+   "length_m": 2609,
+   "turns": 3
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_22.png",
+   "sha256": "57a46effe3840e7fe5c96af6e7282dd4cb46336fc6b555719ad33b6b21972fdb",
+   "length_m": 2562,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_23.png",
+   "sha256": "5cf61a69f0c3ff47bf1ba844fd5d76efde0fa766d164374e3e42e3036c1ecb14",
+   "length_m": 2545,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_24_r1.png",
+   "sha256": "91f23d8aa72b32f43f4f18be64bede3fdae378c79a8055bae124b9597ff9f158",
+   "length_m": 2530,
+   "turns": 9,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/sacramento_24.png",
+   "length_m_orig": 2627,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_25.png",
+   "sha256": "8aef11cde8632058b8cb3f23a5302d69cb77f208d3240a83555ccc10783c7668",
+   "length_m": 2617,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_26.png",
+   "sha256": "d11880b3c5336650081077291859fb94fa87caa3a6075df130c9b07ad39c2855",
+   "length_m": 2610,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_27.png",
+   "sha256": "6cf54a2fa504e9b74695f290fa44a26aef4aeec43fffb7899329aea7402738f5",
+   "length_m": 2679,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_28.png",
+   "sha256": "25d298bac8186eee8609a6cd5ebb8d6b2b9a6a2dd5428124ebc3bd38cb3dde3b",
+   "length_m": 2735,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_29.png",
+   "sha256": "30ea708ecdae92809598f6f10d76c30057896273e0f43e0b962c4e11b843b5c6",
+   "length_m": 2966,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_30.png",
+   "sha256": "e35f1a58bdafd559fa73b3101d60ea60bcf73e8ce839df752e7318d3bae28100",
+   "length_m": 2775,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_31.png",
+   "sha256": "0b6cccf8cb6192ef4b92d25d6faa86cf581da3830b5dc423f35f2bd6aa0ca263",
+   "length_m": 2771,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_32.png",
+   "sha256": "3cb737032f51c90bb3797e1e3eb455c528bf5d2f3b33a9f89f90937edca9c851",
+   "length_m": 2690,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_33.png",
+   "sha256": "9a3673e6c5b93c22f29338de9f6046efa5f7d5c7051f05ae92c71448a25fe7e1",
+   "length_m": 2534,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_34.png",
+   "sha256": "bcd135057ad575f7577844ac688f876ae1b3e6bf5164805e387f8c364ee775ae",
+   "length_m": 2812,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_35.png",
+   "sha256": "46e55d26335f21c0cc9b01d2f60508eb06d0c9cee9d2043429ade37dd9cd6cb0",
+   "length_m": 2706,
+   "turns": 3
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_36_r1.png",
+   "sha256": "0c9191e701e6a572ef619ef427b2b3ddf1b627aca89cca68604927d0430fbd73",
+   "length_m": 2776,
+   "turns": 14,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/sacramento_36.png",
+   "length_m_orig": 2714,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_37.png",
+   "sha256": "0eb454985442cbd5dfd7da676b1688bab84c8189ce52270edbd15639639be30f",
+   "length_m": 2522,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_38.png",
+   "sha256": "3cfeeb5352eac231476c9e2cb1f35f49214b6371885b7bbd412da610242c81c0",
+   "length_m": 2522,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_39.png",
+   "sha256": "c30de3e8969ee5c19d1dedf4b7e0cf4ac393e74897c854d3dd9b20deaab3df78",
+   "length_m": 2906,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_40.png",
+   "sha256": "f760568897301df9d5700ecea943dbe1b0b7690ad44cdb85b89f8749e306d476",
+   "length_m": 2621,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_41.png",
+   "sha256": "a60d53bbd5780492b3e56bfbaa210aceeb61941d12376af70fa55a3dad3d27ee",
+   "length_m": 2550,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_42.png",
+   "sha256": "d5f8de9767dae6ad1cd60be4782d9147cf7eb865e50eb570bb778c6bae4099e4",
+   "length_m": 2599,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_43.png",
+   "sha256": "16a3d42a0c4e3ac284cad3a80d8b82b1cafb63535fe04e6fb963f7ff6416b665",
+   "length_m": 2575,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_44_r1.png",
+   "sha256": "970944550b0aa3248276ba6d545c2942d6a5e9f503060016451aeedaadc3c900",
+   "length_m": 2789,
+   "turns": 7,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/sacramento_44.png",
+   "length_m_orig": 2769,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_45.png",
+   "sha256": "535521c0921fb474bf483e9ac91d803ce901196e5623122ceb54749792adbc82",
+   "length_m": 2523,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_46.png",
+   "sha256": "60392c3c9644a502583eeb809f36e2ffb4ffa913909336f37d95588780201a49",
+   "length_m": 2662,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_47.png",
+   "sha256": "e952a7c84aa1d9959bdd9e6a0791d4cfb37417dadcfa3699a5e7ee8c7212ce6e",
+   "length_m": 2754,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_48.png",
+   "sha256": "c19133fd9e82fe1ab2a275a752f6d15fec5d9d963b52e3b9fe0f0403b7610eab",
+   "length_m": 2676,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_49.png",
+   "sha256": "eb181c9e3507a41a2c30abfbfd479c62c333a1c06170555c4c70952c3bd55473",
+   "length_m": 2541,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_50_r1.png",
+   "sha256": "b0e3de47f7573df91fcf9e336108a455583b46b27709bb17c01e30b1c4a1b6a2",
+   "length_m": 2509,
+   "turns": 14,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/sacramento_50.png",
+   "length_m_orig": 2528,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_51_r1.png",
+   "sha256": "e1bcb776f5f6741ecefbe311ad10ce6b2983af17431645fac476ffce43fac4f7",
+   "length_m": 2723,
+   "turns": 10,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/sacramento_51.png",
+   "length_m_orig": 2616,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_52.png",
+   "sha256": "037c2cbc6eacd155dac7a8913d84c4d21f90cd23512fdeb991ef2d6a982fe428",
+   "length_m": 2759,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_53.png",
+   "sha256": "1204a15c4e8f1f84453675901eb452e5421f7ee940b4908c2fc8e60ddc8a6b96",
+   "length_m": 2748,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_54.png",
+   "sha256": "414922178ebce13bbc1f4da91cdecd6cb07fa2455f3df017b787ccdd4a3efbcf",
+   "length_m": 2621,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_55_r1.png",
+   "sha256": "6d74f9f8f117009f4c5da53a6532533f0b32e4e351fc42bb7b647f9ea26e0a1d",
+   "length_m": 2698,
+   "turns": 6,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/sacramento_55.png",
+   "length_m_orig": 2730,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_56.png",
+   "sha256": "220771a667856b1abb2a19ba62fb4df71527d475d3405e7217075084cfaca040",
+   "length_m": 2523,
+   "turns": 3
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_57.png",
+   "sha256": "00b03495484cd294567707ecfa9475c2f0765e3a21b9d10f210a9e0526bfc31d",
+   "length_m": 2946,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_58.png",
+   "sha256": "5987bea94d32235549572048cba3065fbf314a28d60545326c8827566beebabd",
+   "length_m": 2719,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/sacramento_59.png",
+   "sha256": "a02e38ed70820ce06598437c7735f767081210159bb101f89432c68fbbfc1f6b",
+   "length_m": 2535,
+   "turns": 5
+  }
+ ],
+ "Columbus": [
+  {
+   "path": "assets/sherif_bc/columbus_00.png",
+   "sha256": "44ec139cb488bdeeb3a0d546505b47769fa707eef3871838dd220697371ee3e9",
+   "length_m": 2507,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/columbus_01.png",
+   "sha256": "eb038ae0afb5a2fdda9971405672f24111d93e0e34ac58b17b89029dd508614c",
+   "length_m": 2772,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/columbus_02.png",
+   "sha256": "5367bfb0a2c58c7886e3996266f3a3c74d9e8724cb0fe28cc272c2a9554b346d",
+   "length_m": 2783,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/columbus_03.png",
+   "sha256": "02b495593c511106c0e0ffdac5a85c749d0800bb02060d95e140fff41bf27447",
+   "length_m": 2898,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/columbus_04.png",
+   "sha256": "05db42e5a95cb9ee5b1d4b95283ab4435741e5b5a9d2599e6874940a4b93486d",
+   "length_m": 2893,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/columbus_05.png",
+   "sha256": "6af519d8d9627d5f3ae9564be8116f0b83bd3ffaeff12445b007e2f1324e0b5a",
+   "length_m": 2793,
+   "turns": 16
+  },
+  {
+   "path": "assets/sherif_bc/columbus_06.png",
+   "sha256": "0e481b8b3d1183b577613e225721649e88034096355cabb3ef5830b1cb373f61",
+   "length_m": 2880,
+   "turns": 18
+  },
+  {
+   "path": "assets/sherif_bc/columbus_07.png",
+   "sha256": "e29836525176651a1f6de2278836df31266f4687a2f74a2eded970be7b88e667",
+   "length_m": 2856,
+   "turns": 3
+  },
+  {
+   "path": "assets/sherif_bc/columbus_08_r1.png",
+   "sha256": "898d31c1f31885451790729c54d2419de9d74e95b25a7fd2776c386943e77ff3",
+   "length_m": 2546,
+   "turns": 7,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_08.png",
+   "length_m_orig": 2668,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_09.png",
+   "sha256": "49ec009871372ba43eb72d8ef8d83657b19b50686db577dd4933b2ed9e709b79",
+   "length_m": 2978,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/columbus_10.png",
+   "sha256": "77d1412c6a6598b5d688f8a6084a05533aae4ae900b01c38aced78030dac4392",
+   "length_m": 2693,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/columbus_11.png",
+   "sha256": "a396cbb7806d82a58f7134b7070bab9de7d8c6f9e7347c6ed639bdfa95353e8a",
+   "length_m": 2809,
+   "turns": 14
+  },
+  {
+   "path": "assets/sherif_bc/columbus_12.png",
+   "sha256": "443465f0f74cd52ace9c44b8f7cdc106fdc6db15c0b2721fe1d6f609d78aef6e",
+   "length_m": 2564,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/columbus_13.png",
+   "sha256": "53c947b2a7af0f2a640945cc2520a8aee301f48a06c630df4dfcd1ad58b2c051",
+   "length_m": 2598,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_14.png",
+   "sha256": "a5b9cdc45498ec502050f801433b835331634011a9e7226e9416f312786c88ac",
+   "length_m": 2608,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/columbus_15.png",
+   "sha256": "329492b80326399bb3e216dde4486e35d2f5cdff8cd72c943398062620140585",
+   "length_m": 2759,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/columbus_16.png",
+   "sha256": "91e330c3cd284c76ed34344980b9f7f6735530a336fd2ef0feea591940c4a6f9",
+   "length_m": 2800,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/columbus_17_r1.png",
+   "sha256": "03c1eddf6ad8823bb7979ee23dfb8b0e54e2c23fc21025b89a3e4834de4658de",
+   "length_m": 2876,
+   "turns": 10,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_17.png",
+   "length_m_orig": 2943,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_18.png",
+   "sha256": "6ab235e596a2523df440452ac6eddd2da2aac1eee22bd7745fd1251c87828664",
+   "length_m": 2745,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/columbus_19.png",
+   "sha256": "e3b9597971b8b51d950d5f867a1fa24a7da5148cf69c01297ddbaab8455ccbaa",
+   "length_m": 2574,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_20.png",
+   "sha256": "0bd5f19068d034797f742bee574242e96ff0b3b06ebc2ba479284cc57500d0c9",
+   "length_m": 2545,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/columbus_21.png",
+   "sha256": "1241e80822683eead5297c8184b7feb7fa55fa12d1b3bba2ce7e9ea766d6fb0c",
+   "length_m": 2888,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/columbus_22.png",
+   "sha256": "98399190c656255e64d1c7647d02bcaede9a67aae8dc08cee908799b0354b928",
+   "length_m": 2604,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/columbus_23.png",
+   "sha256": "4fbb56ecafc4fa896385e8e0057144ce2e56b2c85116b0bbb806d5134387e268",
+   "length_m": 2691,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/columbus_24.png",
+   "sha256": "3a080e14d4f87f6b2c1f2990abccaaeb71f51ae29c8028db7949ed31c0c0999f",
+   "length_m": 2679,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/columbus_25.png",
+   "sha256": "5250b9307043467a80e1a10145b0461137541bd3fcf335efd2009dbbf1888567",
+   "length_m": 2923,
+   "turns": 14
+  },
+  {
+   "path": "assets/sherif_bc/columbus_26.png",
+   "sha256": "6ec4e15bc39f16e1910d75c480d9d36e9fc50150206d199b683762d825400894",
+   "length_m": 2608,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/columbus_27.png",
+   "sha256": "00db27329755da2c708db60f501d00ddf179906b3327d86abf57ce421c62ea3c",
+   "length_m": 2627,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/columbus_28.png",
+   "sha256": "d903d6c64d23dc8b4a4387f35b972f487144dfc32d7b38e98b1c9699984e62d5",
+   "length_m": 2942,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/columbus_29.png",
+   "sha256": "a79dbf33305331ab84efc5c2e600688774b2082b37e31c84e6461508bbe67719",
+   "length_m": 2542,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_30.png",
+   "sha256": "081c635728b06a2b24958c7a06f190d6472bd5e26f751f3439624f0c50426470",
+   "length_m": 2806,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/columbus_31.png",
+   "sha256": "c876cf42bdad03e23934f033de8373f8b67fe3db64eb73014c18eef093ca2f6d",
+   "length_m": 2852,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/columbus_32.png",
+   "sha256": "bd523b6a029c1d37d935d14ae0f9503c461fb7ac0124a2f2fe9dcee6e1601d29",
+   "length_m": 2692,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/columbus_33_r1.png",
+   "sha256": "ecff125767e4b53fde75d0f38fc299e84479eb988fcf4a534b6fc90042e44b16",
+   "length_m": 2569,
+   "turns": 12,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_33.png",
+   "length_m_orig": 2533,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_34.png",
+   "sha256": "740f73f966f8542e562d03b5e6694703b7bc32dba12f603083d0111f73abd52d",
+   "length_m": 2716,
+   "turns": 16
+  },
+  {
+   "path": "assets/sherif_bc/columbus_35.png",
+   "sha256": "0ae518d4cf00d102dd695f3e83f84d18ec3256a3f20fd77750589c0f1df5cfb0",
+   "length_m": 2699,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/columbus_36.png",
+   "sha256": "eb46ce810bc37d07d82f2ab6b5b07640f09396fe282fa5dd7923c25a320363bc",
+   "length_m": 2508,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_37.png",
+   "sha256": "1971ed07500e89163d5dab07d40304d28e7b85192f9c4a6dca9b85e27d0d2edc",
+   "length_m": 2587,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/columbus_38.png",
+   "sha256": "22685850c188a3eb716a8344c72552690b183c00acf6bb6e923e045d72ff5bf1",
+   "length_m": 2628,
+   "turns": 14
+  },
+  {
+   "path": "assets/sherif_bc/columbus_39.png",
+   "sha256": "a15623ebaf0d197466e316f884b8849933ae1cf36e7425f9e2927cb63bc95bbc",
+   "length_m": 2716,
+   "turns": 3
+  },
+  {
+   "path": "assets/sherif_bc/columbus_40.png",
+   "sha256": "f667f3863a33b2d9c26a418fc446a1ad0738256aedc502edadfa7b8c6a079ec4",
+   "length_m": 2839,
+   "turns": 3
+  },
+  {
+   "path": "assets/sherif_bc/columbus_41.png",
+   "sha256": "eba295caa821ee21c513cd184aef6f703c37b220bc3b35ddd5da8b8d14ff21ba",
+   "length_m": 2669,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/columbus_42_r1.png",
+   "sha256": "48bbbec4557a5edfb8fd7bd6dac511b67a788827adf6f900b72fa284ab2ff6ce",
+   "length_m": 2722,
+   "turns": 9,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_42.png",
+   "length_m_orig": 2754,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_43.png",
+   "sha256": "6f593618b902f7645d2b04851ba3e97ed7fbde773f2fdd609b4d0d1787f57510",
+   "length_m": 2812,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_44_r1.png",
+   "sha256": "389f32f7574535ba180cf96a9b14a534395a280f525db9a29cc41b29ccae42cc",
+   "length_m": 2578,
+   "turns": 6,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_44.png",
+   "length_m_orig": 2528,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_45_r1.png",
+   "sha256": "a66570cd3b3f193466fcbeb3f26189e6b85e64fd627544993c0f2b5ebe928270",
+   "length_m": 2636,
+   "turns": 9,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_45.png",
+   "length_m_orig": 2546,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_46.png",
+   "sha256": "a580dbcb13f428f88ab57945c4232b5e160436c18adf306b6aeaefde6a7ce0a8",
+   "length_m": 2767,
+   "turns": 15
+  },
+  {
+   "path": "assets/sherif_bc/columbus_47.png",
+   "sha256": "5b49bb171956b1ab67bde8f98469d7142560ab06290482152c7942df524ef398",
+   "length_m": 2543,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/columbus_48_r1.png",
+   "sha256": "4719375f1d8599be7d6a16d6c523389a41c7a0c92caa2a891d3741c6eb8babd3",
+   "length_m": 2610,
+   "turns": 6,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_48.png",
+   "length_m_orig": 2517,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_49.png",
+   "sha256": "7bcc33fbba62f35ea8afac57321c2eb14f5774f195009ee64d931b52c9643bc1",
+   "length_m": 2839,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/columbus_50.png",
+   "sha256": "1ae86417561cf0c468005b4ab9419c70269e713b3df7b093ee1fcf6f899fc1bf",
+   "length_m": 2975,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/columbus_51.png",
+   "sha256": "5f68ef9bcb4f41fd3fe9953105c14041f16b30a7b4a4818d0633c1ebc47dbb31",
+   "length_m": 2586,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_52.png",
+   "sha256": "77be5177d0b59e9bf658108f94e86a50ce04d36166f499b9066749f5f57ec3ee",
+   "length_m": 2791,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_53.png",
+   "sha256": "a075e005f61871ebf805ce65deac905b37c0eee8c337c5224179547a70b09bcc",
+   "length_m": 2578,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/columbus_54.png",
+   "sha256": "196f33b378c0dfbe6c1ae9f677281e7cb4064460f28bafae98a04826ff6bd116",
+   "length_m": 2559,
+   "turns": 1
+  },
+  {
+   "path": "assets/sherif_bc/columbus_55.png",
+   "sha256": "3e6d6105a722fc99f371defbe3651cafda0da6afb37f50ba97f3b2d8665d10c6",
+   "length_m": 2709,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/columbus_56.png",
+   "sha256": "8a5a1a56097af8ead0c3eb9f3413f42a957a9a8db0193d6d5364f0fc0eff36c6",
+   "length_m": 2570,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/columbus_57.png",
+   "sha256": "328f2c4271c44921f741d0bf476a4ffc91d41ef4669ed3c03afeab22b7e15569",
+   "length_m": 2758,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/columbus_58_r1.png",
+   "sha256": "36324987da96f5ce4e48e759b2ede1fc10dc23a999cd18915192e004f2756a12",
+   "length_m": 2800,
+   "turns": 6,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_58.png",
+   "length_m_orig": 2710,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/columbus_59_r1.png",
+   "sha256": "dc7eae46edb7b5c3680b875a013a37c7a2c0c7d2573d2a42219528c4f0a618c9",
+   "length_m": 2632,
+   "turns": 5,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/columbus_59.png",
+   "length_m_orig": 2694,
+   "why": [
+    "overlap"
+   ]
+  }
+ ],
+ "Raleigh": [
+  {
+   "path": "assets/sherif_bc/raleigh_00.png",
+   "sha256": "60c067604ac832f97213d81efd527c2de44e51c9fc8e38aadad162935adaaca1",
+   "length_m": 2582,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_01.png",
+   "sha256": "32e7e76702f75674713cc4167a61d653d431f4d81f86b8333276e735c8f0b287",
+   "length_m": 2705,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_02.png",
+   "sha256": "cdf0321951c2b0437055f72ea31eadddab20a4ea591b93f5616982c4e1ddd722",
+   "length_m": 2764,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_03.png",
+   "sha256": "2e577d12656f5a5b0dc543dddb2581f9d0569ac86e6f4dac167d50bc23214d47",
+   "length_m": 2533,
+   "turns": 14
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_04.png",
+   "sha256": "543b7d15dda9548b27ab3117affa4963a6e5e79fd6d1732cf22949892c9e172f",
+   "length_m": 2690,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_05.png",
+   "sha256": "2eb0c5b9207a8d1e468f2350c7cc4831f956ac31a9e2985f032ec37ac02fad68",
+   "length_m": 2887,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_06.png",
+   "sha256": "9ce540c7dff3a9000402f0ab56b8105616ba6ae852a793ce309c4ca593b7b0a2",
+   "length_m": 2642,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_07.png",
+   "sha256": "1b1f18b81e2ac3a1e958b35c7951dba8c28f7a607d0c33d0b33a0220722e48d0",
+   "length_m": 2591,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_08.png",
+   "sha256": "9fbafb9e43d3206be9901cd7c28e558cee4b11cabed8d5eb34e138e57e5cad8f",
+   "length_m": 2569,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_09.png",
+   "sha256": "6afbb6f1392a6f255b305025eec164f5190d49f703e3e3c66875e18a8c5ddaaa",
+   "length_m": 2875,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_10.png",
+   "sha256": "84e4296498db3d4b368d1b5882e8c51b6377c0344afc2c46e73c49bbcd212614",
+   "length_m": 2510,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_11.png",
+   "sha256": "0f0509fdd5f3a1b537818fc13603634c89c1618e4b6e35e84868af0c4f0ad107",
+   "length_m": 2718,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_12.png",
+   "sha256": "5307cc0345d643fde43720db5a8ed91a71746dfa69958205649cce5b19d9da24",
+   "length_m": 2555,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_13.png",
+   "sha256": "e8d843e6dfc04c61317043f135eda5d62cadacd15647219a52ad8fada3af755f",
+   "length_m": 2909,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_14.png",
+   "sha256": "2258b496ee6c9e48d65d00eb9ba26378c3c8698ad48f7c05fa79f3d3f40a4547",
+   "length_m": 2501,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_15.png",
+   "sha256": "45030c05ee94c3a27e9119341fe943e04b011ac809feec104f91138e1f623d8f",
+   "length_m": 2795,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_16.png",
+   "sha256": "00333c6a57cc0b2ab3ee9ca4356b4d354eb7aad08cda26d17f77667473a40b0c",
+   "length_m": 2630,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_17.png",
+   "sha256": "1db0ccee7c679e1e0e37eac3a67178d0d96f7764b8c216d38353c5d92fe113c8",
+   "length_m": 2550,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_18.png",
+   "sha256": "7633b8161fc6612f403950c5e21e6a1b53c5b7aa6e18afe818c4b278fb03b444",
+   "length_m": 2582,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_19.png",
+   "sha256": "50748e2da586e38f1ca0ab09076bfbf6b36dccf34a0947e3fd0ab90d41bbd21e",
+   "length_m": 2744,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_20.png",
+   "sha256": "723e78d62a97c20800c40db54f055a780ba5409f663bf439adc102753a46635f",
+   "length_m": 2709,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_21.png",
+   "sha256": "949196a0cd4f99322dc80eba6990665108f7c76aa45536b7ca144aea69bd3c16",
+   "length_m": 2619,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_22.png",
+   "sha256": "2ac26b3aadaecb5ddf3fc71dfe0573d4a041eef5690cfcf4b8805a0b3d4e69e9",
+   "length_m": 2656,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_23.png",
+   "sha256": "3ec2002b27f8105b0a16ff5f0c3fa4091ea202f09c8fb6220cfe2b40b28f7b25",
+   "length_m": 2598,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_24.png",
+   "sha256": "c5605a9a00cb1a3b9dc439caa375800019470ba3c8a94e21722998764ad3de37",
+   "length_m": 2834,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_25.png",
+   "sha256": "afa52bec9f5efa710b18f724d50ec0698547772cd548268b7ca60f8137eff05a",
+   "length_m": 2534,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_26_r1.png",
+   "sha256": "22cd0e17697eac3ffc5751d291a95a9b7809474fe3d37f3149aa84e78c405e6d",
+   "length_m": 2546,
+   "turns": 6,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/raleigh_26.png",
+   "length_m_orig": 2649,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_27.png",
+   "sha256": "3a4a162499ad10885c17856ce57cea07094aab913d985b1448dd0d9b7a3a5483",
+   "length_m": 2681,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_28.png",
+   "sha256": "5562804fee7b0cef51f4e9fb5f52721c11b3b3443760db37fa3ee761ad3e87da",
+   "length_m": 2744,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_29.png",
+   "sha256": "ae9fb2c1cd071a939753bf385d55060e666d2265e508fac8bc9468f919de0c7a",
+   "length_m": 2760,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_30_r1.png",
+   "sha256": "7fea1ff57bc9c718a71f85deaeefb48f75aa3b5ddd5110cfc2a7c430e6bced76",
+   "length_m": 2866,
+   "turns": 5,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/raleigh_30.png",
+   "length_m_orig": 2998,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_31.png",
+   "sha256": "e44424fb5f9e54c77695a07ee745c710437de860868d2c7dfaa7543b7252965d",
+   "length_m": 2922,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_32.png",
+   "sha256": "566e18df465c1c3486e8fdf87beab55e1865c7211c10c048ce5eebecb8aaa7eb",
+   "length_m": 2647,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_33.png",
+   "sha256": "ba2fccf8ef42228994afd3c1913cc978ac241f6747e977db13f762ee7e09dcb4",
+   "length_m": 2717,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_34.png",
+   "sha256": "9340c2b80ff59a4ce044a09945140d02929c92dfff0494031f5ef22cde7ce705",
+   "length_m": 2597,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_35.png",
+   "sha256": "a663a84af1e1d3bff8a01fb769567dd8e8c04e767cbd6345f8e055b68905a7ce",
+   "length_m": 2842,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_36.png",
+   "sha256": "6b24f2fc01ba0e78991795a6cb155be8510d1ff3f8eb2e7ec8ffaaf51b3b5428",
+   "length_m": 2650,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_37.png",
+   "sha256": "f2839a48f39dbfc8eb095f5d693dc4567187354ee572a51e7df8560597c44d12",
+   "length_m": 2767,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_38.png",
+   "sha256": "667975542f0078d258cfa59836d445defab8f4d35cbf0ab3b2d7e3e379819edb",
+   "length_m": 2508,
+   "turns": 11
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_39.png",
+   "sha256": "9b4da935590c1b06989e53a3a2c3508a40ba4929d197c515c78ddafe54b80328",
+   "length_m": 2696,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_40.png",
+   "sha256": "afa155d1d99d78a45692a9f3ccaa4be12c1d96a27dafddc48b42aa2e1e646103",
+   "length_m": 2831,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_41.png",
+   "sha256": "222e2581be4db64ea50e3cf6485fb89840ec7a25a34a35bce3f96c1b80eabc57",
+   "length_m": 2746,
+   "turns": 9
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_42.png",
+   "sha256": "cef2dd7658b4383b9f1666b6db62e4117f666b4deb641ed81ba647cd1525a26f",
+   "length_m": 2882,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_43.png",
+   "sha256": "0d2f70fd310a043a90cde1046cd381de33a2ffff8627359017cee41dd2c0e016",
+   "length_m": 2572,
+   "turns": 13
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_44_r1.png",
+   "sha256": "585ce1bf15e55e9e5f8d5f61c57d95bfba9cfbe1c2aee8d66bb05f4b663e7c04",
+   "length_m": 2581,
+   "turns": 4,
+   "redraw": 1,
+   "replaces": "assets/sherif_bc/raleigh_44.png",
+   "length_m_orig": 2637,
+   "why": [
+    "overlap"
+   ]
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_45.png",
+   "sha256": "3080f5762b7c0741445202df01804d86e28ede8b41dfd8f924fdd49b9b28abe2",
+   "length_m": 2700,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_46.png",
+   "sha256": "4bec239dd3c4335775ad660532576bad12e2bdaef58bd5b87c38bbd0cf44cf84",
+   "length_m": 2894,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_47.png",
+   "sha256": "f503385a2f706999b28d05f01f1a4f6690346f2ba781166c651dbf188c2f7bd8",
+   "length_m": 2610,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_48.png",
+   "sha256": "d12fa8cbc595555dc569c1f0f59a527ad563eaf0cae08d7d724318ba059c69f1",
+   "length_m": 2849,
+   "turns": 10
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_49.png",
+   "sha256": "180df40c63f47f892b90948ca6c74df29dd23d58773b06d8bee101efd96c2bdc",
+   "length_m": 2917,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_50.png",
+   "sha256": "931251bce85db9a025041179428fedbd1288da189ca4b0ae0255d1153ccaf519",
+   "length_m": 2684,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_51.png",
+   "sha256": "fcd88fbc93ee7aeea7c935531ec1584d964f66a870170c4ad10704fdb6356acf",
+   "length_m": 2678,
+   "turns": 12
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_52.png",
+   "sha256": "6c47ec778e5d8b7edd27cf4502a50be9f3b9eb4db21674943f3eb66f07751942",
+   "length_m": 2694,
+   "turns": 4
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_53.png",
+   "sha256": "eb9586c0d826579e0790181b8e8a0b5ad154f523c34fe00a5f72c987d06e4d24",
+   "length_m": 2695,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_54.png",
+   "sha256": "bf012de9d1d66eafcf842508a4d9c5d966c49aa7f1b4ae3321bda3585ba35915",
+   "length_m": 2633,
+   "turns": 6
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_55.png",
+   "sha256": "3a662bae3cb9d0bb58df48b1b67f1d4d5eeaa289798cc20a72cc7ca3aa011d1e",
+   "length_m": 2535,
+   "turns": 8
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_56.png",
+   "sha256": "2eb5c54ca2c88bc64e2e17f5e91310621b74a4ec7902af3af22a2f8c737f3f4f",
+   "length_m": 2602,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_57.png",
+   "sha256": "f9bc35a4848beb3d8b9850144440c88140151141418c0afe61451f633c724f65",
+   "length_m": 2729,
+   "turns": 5
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_58.png",
+   "sha256": "35758dc08f8c24b62f7863df0b7f7fd4bc5a45d867c8069bedf41cce23eb6cac",
+   "length_m": 2750,
+   "turns": 7
+  },
+  {
+   "path": "assets/sherif_bc/raleigh_59.png",
+   "sha256": "5a30ef00eb65eca75029a0622765d39e5327d8b591342247d9a8f1eb05ae8652",
+   "length_m": 2761,
+   "turns": 13
+  }
+ ]
+}

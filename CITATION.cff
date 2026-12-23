@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it was written for."
+title: "busy-agent"
+version: 0.1.0
+license: MIT
+authors:
+  - given-names: Weijie
+    family-names: Lyu
+  - given-names: Dingyi
+    family-names: Dai
+  - given-names: Ming-Hsuan
+    family-names: Yang
+preferred-citation:
+  type: article
+  title: "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"
+  authors:
+    - given-names: Weijie
+      family-names: Lyu
+    - given-names: Dingyi
+      family-names: Dai
+    - given-names: Ming-Hsuan
+      family-names: Yang

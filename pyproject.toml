@@ -1,0 +1,22 @@
+[project]
+name = "busy-agent"
+license = "MIT"
+license-files = ["LICENSE"]
+version = "0.1.0"
+description = "BusyAgent: a platform for running psychology experiments on AI agents"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic==2.3.0",          # the SDK versions the paper ran on
+    "openai==3.28.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+busy-agent = "busy_agent.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["busy_agent"]

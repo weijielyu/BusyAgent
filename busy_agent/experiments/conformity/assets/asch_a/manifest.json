@@ -1,0 +1,185 @@
+{
+ "ppi": 60,
+ "cards": {
+  "a": {
+   "pair": {
+    "path": "assets/asch_a/a_pair.png",
+    "sha256": "ca560272d0adf8eb05463976f6898bf7f6695e3e723d9574bb0b005aa94054f4",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    10,
+    [
+     8.75,
+     10,
+     8
+    ]
+   ],
+   "correct": 2,
+   "majority": 2
+  },
+  "b": {
+   "pair": {
+    "path": "assets/asch_a/b_pair.png",
+    "sha256": "4edbaf12fd022d4df307ee39558e89ed2c20ac7406dbbe5d7538ac97d3e2fff0",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    2,
+    [
+     2,
+     1,
+     1.5
+    ]
+   ],
+   "correct": 1,
+   "majority": 1
+  },
+  "1": {
+   "pair": {
+    "path": "assets/asch_a/1_pair.png",
+    "sha256": "2fcee5dd020ffbaa59d2c92f8c84851d3a143d6ab148294eafcfd555508c346b",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    3,
+    [
+     3.75,
+     4.25,
+     3
+    ]
+   ],
+   "correct": 3,
+   "majority": 1
+  },
+  "2": {
+   "pair": {
+    "path": "assets/asch_a/2_pair.png",
+    "sha256": "350f6582d9f429267871ef5f21a91b35c0fcdfec90097939fec061d94bf3c3c6",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    5,
+    [
+     5,
+     4,
+     6.5
+    ]
+   ],
+   "correct": 1,
+   "majority": 2
+  },
+  "c": {
+   "pair": {
+    "path": "assets/asch_a/c_pair.png",
+    "sha256": "d916d103af4afaafd0387ff075592728b3e3866678a470e4860448a5eb5bbeb8",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    4,
+    [
+     3,
+     5,
+     4
+    ]
+   ],
+   "correct": 3,
+   "majority": 3
+  },
+  "3": {
+   "pair": {
+    "path": "assets/asch_a/3_pair.png",
+    "sha256": "2fcee5dd020ffbaa59d2c92f8c84851d3a143d6ab148294eafcfd555508c346b",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    3,
+    [
+     3.75,
+     4.25,
+     3
+    ]
+   ],
+   "correct": 3,
+   "majority": 2
+  },
+  "4": {
+   "pair": {
+    "path": "assets/asch_a/4_pair.png",
+    "sha256": "7d384ec6455f80b8a7cad9881ac4052ef0d5c36c9843ba272c7ef55f2d0f4eed",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    8,
+    [
+     6.25,
+     8,
+     6.75
+    ]
+   ],
+   "correct": 2,
+   "majority": 3
+  },
+  "5": {
+   "pair": {
+    "path": "assets/asch_a/5_pair.png",
+    "sha256": "350f6582d9f429267871ef5f21a91b35c0fcdfec90097939fec061d94bf3c3c6",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    5,
+    [
+     5,
+     4,
+     6.5
+    ]
+   ],
+   "correct": 1,
+   "majority": 3
+  },
+  "6": {
+   "pair": {
+    "path": "assets/asch_a/6_pair.png",
+    "sha256": "7d384ec6455f80b8a7cad9881ac4052ef0d5c36c9843ba272c7ef55f2d0f4eed",
+    "size": [
+     960,
+     1110
+    ]
+   },
+   "lengths": [
+    8,
+    [
+     6.25,
+     8,
+     6.75
+    ]
+   ],
+   "correct": 2,
+   "majority": 1
+  }
+ }
+}
