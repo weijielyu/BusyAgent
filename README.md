@@ -4,7 +4,7 @@
 <sup>1</sup>University of California, Merced &nbsp; <sup>2</sup>Cornell University
 
 [![Website](https://img.shields.io/badge/Website-BusyAgent?logo=googlechrome&logoColor=%237FAED0&label=BusyAgent&labelColor=%23DFE3E8&color=%237FAED0)](https://weijielyu.github.io/BusyAgent)
-[![Paper](https://img.shields.io/badge/Paper-arXiv?logo=arxiv&logoColor=%23A5554A&label=arXiv&labelColor=%23DFE3E8&color=%23A5554A)](https://arxiv.org/abs/XXXX.XXXXX)
+[![Paper](https://img.shields.io/badge/Paper-arXiv?logo=arxiv&logoColor=%23A5554A&label=arXiv&labelColor=%23DFE3E8&color=%23A5554A)](https://arxiv.org/abs/2612.39769)
 
 **BusyAgent is a platform for running psychology experiments on AI agents.** It places an agent in a simulated workplace,
 runs a classic experiment as part of its job, and records everything the agent sees, says and does.
@@ -198,7 +198,7 @@ If you find our work useful for your project, please consider citing our paper.
 @article{lyu2026busy,
   title   = {Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work},
   author  = {Lyu, Weijie and Dai, Dingyi and Yang, Ming-Hsuan},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.39769},
   year    = {2026}
 }
 ```
